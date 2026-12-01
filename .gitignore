@@ -1,0 +1,3 @@
+node_modules/
+ttc/*.pyc
+__pycache__/
