@@ -1,0 +1,1400 @@
+entity_type,term_id,name,slug,parent_id,parent_name,continent,region,archive_url,articles,wp_reported_count,listed
+country,658,Ethiopia,ethiopia,0,,Africa,Eastern Africa,https://traveltourcare.com/ethiopia/,1,1,yes
+country,1043,Kenya,kenya,0,,Africa,Eastern Africa,https://traveltourcare.com/kenya/,3,3,yes
+country,1089,Madagascar,madagascar,0,,Africa,Eastern Africa,https://traveltourcare.com/madagascar/,1,1,yes
+country,1090,Malawi,malawi,0,,Africa,Eastern Africa,https://traveltourcare.com/malawi/,1,1,yes
+country,1127,Mauritius,mauritius,0,,Africa,Eastern Africa,https://traveltourcare.com/mauritius/,1,1,yes
+country,1176,Mozambique,mozambique,0,,Africa,Eastern Africa,https://traveltourcare.com/mozambique/,9,9,yes
+country,1333,Rwanda,rwanda,0,,Africa,Eastern Africa,https://traveltourcare.com/rwanda/,8,8,yes
+country,1395,Seychelles,seychelles,0,,Africa,Eastern Africa,https://traveltourcare.com/seychelles/,1,1,yes
+country,1422,Somalia,somalia,0,,Africa,Eastern Africa,https://traveltourcare.com/somalia/,2,2,yes
+country,1437,South Sudan,south-sudan,0,,Africa,Eastern Africa,https://traveltourcare.com/south-sudan/,2,2,yes
+country,1468,Sudan,sudan,0,,Africa,Eastern Africa,https://traveltourcare.com/sudan/,2,2,yes
+country,1504,Tanzania,tanzania,0,,Africa,Eastern Africa,https://traveltourcare.com/tanzania/,9,9,yes
+country,1562,Uganda,uganda,0,,Africa,Eastern Africa,https://traveltourcare.com/uganda/,1,1,yes
+country,1701,Zambia,zambia,0,,Africa,Eastern Africa,https://traveltourcare.com/zambia/,9,9,yes
+country,1710,Zimbabwe,zimbabwe,0,,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/,10,10,yes
+country,371,Angola,angola,0,,Africa,Middle Africa,https://traveltourcare.com/angola/,1,1,yes
+country,584,Congo,congo,0,,Africa,Middle Africa,https://traveltourcare.com/congo/,1,1,yes
+country,694,Gabon,gabon,0,,Africa,Middle Africa,https://traveltourcare.com/gabon/,1,1,yes
+country,361,Algeria,algeria,0,,Africa,Northern Africa,https://traveltourcare.com/algeria/,5,5,yes
+country,636,Egypt,egypt,0,,Africa,Northern Africa,https://traveltourcare.com/egypt/,9,9,yes
+country,1062,Libya,libya,0,,Africa,Northern Africa,https://traveltourcare.com/libya/,1,1,yes
+country,1169,Morocco,morocco,0,,Africa,Northern Africa,https://traveltourcare.com/morocco/,7,7,yes
+country,1525,Tunisia,tunisia,0,,Africa,Northern Africa,https://traveltourcare.com/tunisia/,2,2,yes
+country,494,Botswana,botswana,0,,Africa,Southern Africa,https://traveltourcare.com/botswana/,9,9,yes
+country,1060,Lesotho,lesotho,0,,Africa,Southern Africa,https://traveltourcare.com/lesotho/,1,1,yes
+country,1185,Namibia,namibia,0,,Africa,Southern Africa,https://traveltourcare.com/namibia/,4,4,yes
+country,1423,South Africa,south-africa,0,,Africa,Southern Africa,https://traveltourcare.com/south-africa/,14,14,yes
+country,651,Equatorial Guinea,equatorial-guinea,0,,Africa,Western Africa,https://traveltourcare.com/equatorial-guinea/,1,1,yes
+country,695,Gambia,gambia,0,,Africa,Western Africa,https://traveltourcare.com/gambia/,1,1,yes
+country,763,Guinea,guinea,0,,Africa,Western Africa,https://traveltourcare.com/guinea/,2,2,yes
+country,764,Guinea Bissau,guinea-bissau,0,,Africa,Western Africa,https://traveltourcare.com/guinea-bissau/,1,1,yes
+country,1061,Liberia,liberia,0,,Africa,Western Africa,https://traveltourcare.com/liberia/,2,2,yes
+country,1126,Mauritania,mauritania,0,,Africa,Western Africa,https://traveltourcare.com/mauritania/,1,1,yes
+country,1389,Senegal,senegal,0,,Africa,Western Africa,https://traveltourcare.com/senegal/,1,1,yes
+country,1396,Sierra Leone,sierra-leone,0,,Africa,Western Africa,https://traveltourcare.com/sierra-leone/,1,1,yes
+country,1523,Togo,togo,0,,Africa,Western Africa,https://traveltourcare.com/togo/,1,1,yes
+country,1028,Kazakhstan,kazakhstan,0,,Asia,Central Asia,https://traveltourcare.com/kazakhstan/,15,15,yes
+country,1048,Kyrgyzstan,kyrgyzstan,0,,Asia,Central Asia,https://traveltourcare.com/kyrgyzstan/,1,1,yes
+country,1503,Tajikistan,tajikistan,0,,Asia,Central Asia,https://traveltourcare.com/tajikistan/,1,1,yes
+country,1557,Turkmenistan,turkmenistan,0,,Asia,Central Asia,https://traveltourcare.com/turkmenistan/,5,5,yes
+country,1653,Uzbekistan,uzbekistan,0,,Asia,Central Asia,https://traveltourcare.com/uzbekistan/,14,14,yes
+country,535,China,china,0,,Asia,Eastern Asia,https://traveltourcare.com/china/,60,59,yes
+country,781,Hong Kong,hong-kong,0,,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/,16,16,yes
+country,987,Japan,japan,0,,Asia,Eastern Asia,https://traveltourcare.com/japan/,25,21,yes
+country,1436,South Korea,south-korea,0,,Asia,Eastern Asia,https://traveltourcare.com/south-korea/,4,5,yes
+country,529,Cambodia,cambodia,0,,Asia,South-Eastern Asia,https://traveltourcare.com/cambodia/,1,1,yes
+country,852,Indonesia,indonesia,0,,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/,14,13,yes
+country,1049,Laos,laos,0,,Asia,South-Eastern Asia,https://traveltourcare.com/laos/,1,1,yes
+country,1091,Malaysia,malaysia,0,,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/,32,32,yes
+country,1123,Maldives,maldives,0,,Asia,South-Eastern Asia,https://traveltourcare.com/maldives/,1,1,yes
+country,1278,Philippines,philippines,0,,Asia,South-Eastern Asia,https://traveltourcare.com/philippines/,1,1,yes
+country,1397,Singapore,singapore,0,,Asia,South-Eastern Asia,https://traveltourcare.com/singapore/,6,6,yes
+country,1513,Thailand,thailand,0,,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/,13,13,yes
+country,1668,Vietnam,vietnam,0,,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/,41,36,yes
+country,347,Afghanistan,afghanistan,0,,Asia,Southern Asia,https://traveltourcare.com/afghanistan/,1,1,yes
+country,441,Bangladesh,bangladesh,0,,Asia,Southern Asia,https://traveltourcare.com/bangladesh/,12,12,yes
+country,818,India,india,0,,Asia,Southern Asia,https://traveltourcare.com/india/,35,34,yes
+country,867,Iran,iran,0,,Asia,Southern Asia,https://traveltourcare.com/iran/,30,30,yes
+country,1190,Nepal,nepal,0,,Asia,Southern Asia,https://traveltourcare.com/nepal/,10,10,yes
+country,1249,Pakistan,pakistan,0,,Asia,Southern Asia,https://traveltourcare.com/pakistan/,1,1,yes
+country,1459,Sri Lanka,sri-lanka,0,,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/,8,8,yes
+country,386,Armenia,armenia,0,,Asia,Western Asia,https://traveltourcare.com/armenia/,21,21,yes
+country,427,Azerbaijan,azerbaijan,0,,Asia,Western Asia,https://traveltourcare.com/azerbaijan/,8,8,yes
+country,435,Bahrain,bahrain,0,,Asia,Western Asia,https://traveltourcare.com/bahrain/,7,7,yes
+country,605,Cyprus,cyprus,0,,Asia,Western Asia,https://traveltourcare.com/cyprus/,7,7,yes
+country,696,Georgia,georgia,0,,Asia,Western Asia,https://traveltourcare.com/georgia/,6,6,yes
+country,897,Iraq,iraq,0,,Asia,Western Asia,https://traveltourcare.com/iraq/,19,19,yes
+country,925,Israel,israel,0,,Asia,Western Asia,https://traveltourcare.com/israel/,17,17,yes
+country,1010,Jordan,jordan,0,,Asia,Western Asia,https://traveltourcare.com/jordan/,18,17,yes
+country,1047,Kuwait,kuwait,0,,Asia,Western Asia,https://traveltourcare.com/kuwait/,1,1,yes
+country,1059,Lebanon,lebanon,0,,Asia,Western Asia,https://traveltourcare.com/lebanon/,1,1,yes
+country,1300,Qatar,qatar,0,,Asia,Western Asia,https://traveltourcare.com/qatar/,1,1,yes
+country,1346,Saudi Arabia,saudi-arabia,0,,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/,43,43,yes
+country,1502,Syria,syria,0,,Asia,Western Asia,https://traveltourcare.com/syria/,1,1,yes
+country,1526,Turkey,turkey,0,,Asia,Western Asia,https://traveltourcare.com/turkey/,40,40,yes
+country,1570,United Arab Emirates,united-arab-emirates,0,,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/,14,14,yes
+country,1700,Yemen,yemen,0,,Asia,Western Asia,https://traveltourcare.com/yemen/,1,1,yes
+country,454,Belarus,belarus,0,,Europe,Eastern Europe,https://traveltourcare.com/belarus/,11,11,yes
+country,522,Bulgaria,bulgaria,0,,Europe,Eastern Europe,https://traveltourcare.com/bulgaria/,6,6,yes
+country,613,Czechia,czechia,0,,Europe,Eastern Europe,https://traveltourcare.com/czechia/,10,10,yes
+country,797,Hungary,hungary,0,,Europe,Eastern Europe,https://traveltourcare.com/hungary/,17,17,yes
+country,1046,Kosovo,kosovo,0,,Europe,Eastern Europe,https://traveltourcare.com/kosovo/,1,1,yes
+country,1155,Moldova,moldova,0,,Europe,Eastern Europe,https://traveltourcare.com/moldova/,6,6,yes
+country,1279,Poland,poland,0,,Europe,Eastern Europe,https://traveltourcare.com/poland/,13,13,yes
+country,1301,Romania,romania,0,,Europe,Eastern Europe,https://traveltourcare.com/romania/,16,15,yes
+country,1314,Russia,russia,0,,Europe,Eastern Europe,https://traveltourcare.com/russia/,20,20,yes
+country,1401,Slovakia,slovakia,0,,Europe,Eastern Europe,https://traveltourcare.com/slovakia/,20,20,yes
+country,1563,Ukraine,ukraine,0,,Europe,Eastern Europe,https://traveltourcare.com/ukraine/,7,7,yes
+country,623,Denmark,denmark,0,,Europe,Northern Europe,https://traveltourcare.com/denmark/,11,11,yes
+country,652,Estonia,estonia,0,,Europe,Northern Europe,https://traveltourcare.com/estonia/,6,6,yes
+country,659,Finland,finland,0,,Europe,Northern Europe,https://traveltourcare.com/finland/,20,20,yes
+country,812,Iceland,iceland,0,,Europe,Northern Europe,https://traveltourcare.com/iceland/,9,9,yes
+country,913,Ireland,ireland,0,,Europe,Northern Europe,https://traveltourcare.com/ireland/,12,12,yes
+country,1050,Latvia,latvia,0,,Europe,Northern Europe,https://traveltourcare.com/latvia/,8,8,yes
+country,1064,Lithuania,lithuania,0,,Europe,Northern Europe,https://traveltourcare.com/lithuania/,13,13,yes
+country,1237,Norway,norway,0,,Europe,Northern Europe,https://traveltourcare.com/norway/,12,12,yes
+country,1470,Sweden,sweden,0,,Europe,Northern Europe,https://traveltourcare.com/sweden/,15,15,yes
+country,1583,United Kingdom,united-kingdom,0,,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/,56,56,yes
+country,348,Albania,albania,0,,Europe,Southern Europe,https://traveltourcare.com/albania/,13,13,yes
+country,366,Andorra,andorra,0,,Europe,Southern Europe,https://traveltourcare.com/andorra/,5,5,yes
+country,487,Bosnia,bosnia-and-herzegovina,0,,Europe,Southern Europe,https://traveltourcare.com/bosnia/,8,8,yes
+country,593,Croatia,croatia,0,,Europe,Southern Europe,https://traveltourcare.com/croatia/,13,13,yes
+country,751,Greece,greece,0,,Europe,Southern Europe,https://traveltourcare.com/greece/,9,9,yes
+country,942,Italy,italy,0,,Europe,Southern Europe,https://traveltourcare.com/italy/,44,43,yes
+country,1125,Malta,malta,0,,Europe,Southern Europe,https://traveltourcare.com/malta/,1,1,yes
+country,1161,Montenegro,montenegro,0,,Europe,Southern Europe,https://traveltourcare.com/montenegro/,8,8,yes
+country,1236,North Macedonia,north-macedonia,0,,Europe,Southern Europe,https://traveltourcare.com/north-macedonia/,1,1,yes
+country,1292,Portugal,portugal,0,,Europe,Southern Europe,https://traveltourcare.com/portugal/,8,8,yes
+country,1344,San Marino,san-marino,0,,Europe,Southern Europe,https://traveltourcare.com/san-marino/,1,1,yes
+country,1390,Serbia,serbia,0,,Europe,Southern Europe,https://traveltourcare.com/serbia/,5,5,yes
+country,1415,Slovenia,slovenia,0,,Europe,Southern Europe,https://traveltourcare.com/slovenia/,8,8,yes
+country,1438,Spain,spain,0,,Europe,Southern Europe,https://traveltourcare.com/spain/,29,28,yes
+country,414,Austria,austria,0,,Europe,Western Europe,https://traveltourcare.com/austria/,14,14,yes
+country,465,Belgium,belgium,0,,Europe,Western Europe,https://traveltourcare.com/belgium/,18,18,yes
+country,671,France,france,0,,Europe,Western Europe,https://traveltourcare.com/france/,33,33,yes
+country,701,Germany,germany,0,,Europe,Western Europe,https://traveltourcare.com/germany/,52,52,yes
+country,1063,Liechtenstein,liechtenstein,0,,Europe,Western Europe,https://traveltourcare.com/liechtenstein/,1,1,yes
+country,1076,Luxembourg,luxembourg,0,,Europe,Western Europe,https://traveltourcare.com/luxembourg/,13,13,yes
+country,1200,Netherlands,netherlands,0,,Europe,Western Europe,https://traveltourcare.com/netherlands/,26,26,yes
+country,1484,Switzerland,switzerland,0,,Europe,Western Europe,https://traveltourcare.com/switzerland/,27,26,yes
+country,434,Bahamas,bahamas,0,,North America,Caribbean,https://traveltourcare.com/bahamas/,1,1,yes
+country,634,Dominica,dominica,0,,North America,Caribbean,https://traveltourcare.com/dominica/,1,1,yes
+country,767,Haiti,haiti,0,,North America,Caribbean,https://traveltourcare.com/haiti/,1,1,yes
+country,985,Jamaica,jamaica,0,,North America,Caribbean,https://traveltourcare.com/jamaica/,2,2,yes
+country,1342,Saint Lucia,saint-lucia,0,,North America,Caribbean,https://traveltourcare.com/saint-lucia/,1,1,yes
+country,1524,Trinidad,trinidad,0,,North America,Caribbean,https://traveltourcare.com/trinidad/,1,1,yes
+country,585,Costa Rica,costa-rica,0,,North America,Central America,https://traveltourcare.com/costa-rica/,8,8,yes
+country,644,El Salvador,el-salvador,0,,North America,Central America,https://traveltourcare.com/el-salvador/,7,7,yes
+country,757,Guatemala,guatemala,0,,North America,Central America,https://traveltourcare.com/guatemala/,6,6,yes
+country,768,Honduras,honduras,0,,North America,Central America,https://traveltourcare.com/honduras/,14,14,yes
+country,1128,Mexico,mexico,0,,North America,Central America,https://traveltourcare.com/mexico/,30,30,yes
+country,1235,Nicaragua,nicaragua,0,,North America,Central America,https://traveltourcare.com/nicaragua/,1,1,yes
+country,1250,Panama,panama,0,,North America,Central America,https://traveltourcare.com/panama/,7,7,yes
+country,530,Canada,canada,0,,North America,Northern America,https://traveltourcare.com/canada/,3,3,yes
+country,1634,United States,united-states,0,,North America,Northern America,https://traveltourcare.com/united-states/,15,15,yes
+country,402,Australia,australia,0,,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/,14,14,yes
+country,1226,New Zealand,new-zealand,0,,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/,8,8,yes
+country,1421,Solomon Islands,solomon-islands,0,,Oceania,Melanesia,https://traveltourcare.com/solomon-islands/,1,1,yes
+country,1666,Vanuatu,vanuatu,0,,Oceania,Melanesia,https://traveltourcare.com/vanuatu/,1,1,yes
+country,1343,Samoa,samoa,0,,Oceania,Polynesia,https://traveltourcare.com/samoa/,1,1,yes
+country,478,Bolivia,bolivia,0,,South America,Andean Region,https://traveltourcare.com/bolivia/,10,10,yes
+country,635,Ecuador,ecuador,0,,South America,Andean Region,https://traveltourcare.com/ecuador/,1,1,yes
+country,1265,Peru,peru,0,,South America,Andean Region,https://traveltourcare.com/peru/,13,13,yes
+country,1667,Venezuela,venezuela,0,,South America,Andean Region,https://traveltourcare.com/venezuela/,1,1,yes
+country,503,Brazil,brazil,0,,South America,Brazil,https://traveltourcare.com/brazil/,19,19,yes
+country,765,Guyana,guyana,0,,South America,Northern South America,https://traveltourcare.com/guyana/,2,2,yes
+country,1469,Suriname,suriname,0,,South America,Northern South America,https://traveltourcare.com/suriname/,1,1,yes
+country,372,Argentina,argentina,0,,South America,Southern Cone,https://traveltourcare.com/argentina/,15,15,yes
+country,533,Chile,chile,0,,South America,Southern Cone,https://traveltourcare.com/chile/,3,3,yes
+country,1256,Paraguay,paraguay,0,,South America,Southern Cone,https://traveltourcare.com/paraguay/,9,9,yes
+country,1652,Uruguay,uruguay,0,,South America,Southern Cone,https://traveltourcare.com/uruguay/,1,1,yes
+city,349,Berat,berat,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/berat/,1,1,yes
+city,350,Durres,durres,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/durres/,1,1,yes
+city,351,Elbasan,elbasan,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/elbasan/,1,1,yes
+city,352,Fier,fier,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/fier/,1,1,yes
+city,353,Gjirokaster,gjirokaster,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/gjirokaster/,1,1,yes
+city,354,Kamez,kamez,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/kamez/,1,1,yes
+city,355,Korce,korce,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/korce/,1,1,yes
+city,356,Kruje,kruje,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/kruje/,1,1,yes
+city,357,Lushnje,lushnje,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/lushnje/,1,1,yes
+city,358,Shkoder,shkoder,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/shkoder/,1,1,yes
+city,359,Tirana,tirana,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/tirana/,1,1,yes
+city,360,Vlore,vlore,348,Albania,Europe,Southern Europe,https://traveltourcare.com/albania/vlore/,1,1,yes
+city,362,Algiers,algiers,361,Algeria,Africa,Northern Africa,https://traveltourcare.com/algeria/algiers/,1,1,yes
+city,363,Constantine,constantine,361,Algeria,Africa,Northern Africa,https://traveltourcare.com/algeria/constantine/,1,1,yes
+city,364,Djefa,djefa,361,Algeria,Africa,Northern Africa,https://traveltourcare.com/algeria/djefa/,1,1,yes
+city,365,Oran,oran,361,Algeria,Africa,Northern Africa,https://traveltourcare.com/algeria/oran/,1,1,yes
+city,367,Andorra La Vella,andorra-la-vella,366,Andorra,Europe,Southern Europe,https://traveltourcare.com/andorra/andorra-la-vella/,1,1,yes
+city,368,Encamp,encamp,366,Andorra,Europe,Southern Europe,https://traveltourcare.com/andorra/encamp/,1,1,yes
+city,369,La Massana,la-massana,366,Andorra,Europe,Southern Europe,https://traveltourcare.com/andorra/la-massana/,1,1,yes
+city,370,Les Escaldes,les-escaldes,366,Andorra,Europe,Southern Europe,https://traveltourcare.com/andorra/les-escaldes/,1,1,yes
+city,373,Buenos Aires,buenos-aires,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/buenos-aires/,1,1,yes
+city,374,Cordoba,cordoba,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/cordoba/,2,2,yes
+city,375,Corrientes,corrientes,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/corrientes/,1,1,yes
+city,376,La Plata,la-plata,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/la-plata/,1,1,yes
+city,377,La Rioja,la-rioja,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/la-rioja/,1,1,yes
+city,378,Mar Del Plata,mar-del-plata,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/mar-del-plata/,1,1,yes
+city,379,Mendoza,mendoza,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/mendoza/,1,1,yes
+city,380,Neuquen,neuquen,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/neuquen/,1,1,yes
+city,381,Rosario,rosario,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/rosario/,1,1,yes
+city,382,Salta,salta,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/salta/,1,1,yes
+city,383,San Miguel De Tucuman,san-miguel-de-tucuman,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/san-miguel-de-tucuman/,1,1,yes
+city,384,Santiago Del Estero,santiago-del-estero,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/santiago-del-estero/,1,1,yes
+city,385,Villa,villa,372,Argentina,South America,Southern Cone,https://traveltourcare.com/argentina/villa/,1,1,yes
+city,387,Armavir Armenia,armavir-armenia,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/armavir-armenia/,1,1,yes
+city,388,Artashat,artashat,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/artashat/,1,1,yes
+city,389,Ashtarak,ashtarak,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/ashtarak/,2,2,yes
+city,390,Charentsavan,charentsavan,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/charentsavan/,1,1,yes
+city,391,Dilijan,dilijan,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/dilijan/,1,1,yes
+city,392,Gavar,gavar,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/gavar/,1,1,yes
+city,393,Goris,goris,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/goris/,2,2,yes
+city,394,Gyumri,gyumri,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/gyumri/,1,1,yes
+city,395,Hrazdan,hrazdan,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/hrazdan/,1,1,yes
+city,396,Ijevan,ijevan,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/ijevan/,2,2,yes
+city,397,Kapan,kapan,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/kapan/,2,2,yes
+city,398,Masis,masis,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/masis/,1,1,yes
+city,399,Vagharshapat,vagharshapat,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/vagharshapat/,2,2,yes
+city,400,Vanadzor,vanadzor,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/vanadzor/,1,1,yes
+city,401,Yerevan,yerevan,386,Armenia,Asia,Western Asia,https://traveltourcare.com/armenia/yerevan/,1,1,yes
+city,403,Adelaide,adelaide,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/adelaide/,1,1,yes
+city,404,Brisbane,brisbane,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/brisbane/,1,1,yes
+city,405,Canberra,canberra,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/canberra/,1,1,yes
+city,406,Geelong,geelong,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/geelong/,1,1,yes
+city,407,Gold Coast,gold-coast,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/gold-coast/,1,1,yes
+city,408,Hobart,hobart,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/hobart/,1,1,yes
+city,409,Logan City,logan-city,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/logan-city/,1,1,yes
+city,410,Melbourne,melbourne,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/melbourne/,1,1,yes
+city,411,Perth,perth,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/perth/,2,2,yes
+city,412,Sydney,sydney,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/sydney/,1,1,yes
+city,413,Wollongong,wollongong,402,Australia,Oceania,Australia and New Zealand,https://traveltourcare.com/australia/wollongong/,1,1,yes
+city,415,Bregenz,bregenz,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/bregenz/,1,1,yes
+city,416,Dornbirn,dornbirn,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/dornbirn/,1,1,yes
+city,417,Feldkirch,feldkirch,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/feldkirch/,1,1,yes
+city,418,Graz,graz,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/graz/,1,1,yes
+city,419,Innsbruck,innsbruck,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/innsbruck/,1,1,yes
+city,420,Klagenfurt,klagenfurt,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/klagenfurt/,1,1,yes
+city,421,Linz,linz,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/linz/,1,1,yes
+city,422,Salzburg,salzburg,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/salzburg/,1,1,yes
+city,423,Steyr,steyr,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/steyr/,1,1,yes
+city,424,Vienna,vienna,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/vienna/,1,1,yes
+city,425,Villach,villach,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/villach/,1,1,yes
+city,426,Wiener Neustadt,wiener-neustadt,414,Austria,Europe,Western Europe,https://traveltourcare.com/austria/wiener-neustadt/,1,1,yes
+city,428,Baku,baku,427,Azerbaijan,Asia,Western Asia,https://traveltourcare.com/azerbaijan/baku/,1,1,yes
+city,429,Ganja,ganja,427,Azerbaijan,Asia,Western Asia,https://traveltourcare.com/azerbaijan/ganja/,1,1,yes
+city,430,Khirdalan,khirdalan,427,Azerbaijan,Asia,Western Asia,https://traveltourcare.com/azerbaijan/khirdalan/,2,2,yes
+city,431,Mingachevir,mingachevir,427,Azerbaijan,Asia,Western Asia,https://traveltourcare.com/azerbaijan/mingachevir/,1,1,yes
+city,432,Nakhchivan,nakhchivan,427,Azerbaijan,Asia,Western Asia,https://traveltourcare.com/azerbaijan/nakhchivan/,1,1,yes
+city,433,Sumgayit,sumgayit,427,Azerbaijan,Asia,Western Asia,https://traveltourcare.com/azerbaijan/sumgayit/,1,1,yes
+city,436,Hamad Town,hamad-town,435,Bahrain,Asia,Western Asia,https://traveltourcare.com/bahrain/hamad-town/,1,1,yes
+city,437,Isa Town,isa-town,435,Bahrain,Asia,Western Asia,https://traveltourcare.com/bahrain/isa-town/,1,1,yes
+city,438,Manama,manama,435,Bahrain,Asia,Western Asia,https://traveltourcare.com/bahrain/manama/,1,1,yes
+city,439,Muharraq,muharraq,435,Bahrain,Asia,Western Asia,https://traveltourcare.com/bahrain/muharraq/,1,1,yes
+city,440,Riffa,riffa,435,Bahrain,Asia,Western Asia,https://traveltourcare.com/bahrain/riffa/,1,1,yes
+city,442,Barishal,barishal,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/barishal/,1,1,yes
+city,443,Chattogram,chattogram,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/chattogram/,1,1,yes
+city,444,Cumilla,cumilla,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/cumilla/,1,1,yes
+city,445,Dhaka,dhaka,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/dhaka/,1,1,yes
+city,446,Gazipur,gazipur,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/gazipur/,1,1,yes
+city,447,Khulna,khulna,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/khulna/,1,1,yes
+city,448,Madaripur,madaripur,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/madaripur/,1,1,yes
+city,449,Nabinagar,nabinagar,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/nabinagar/,0,0,no
+city,450,Naogaon,naogaon,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/naogaon/,1,1,yes
+city,451,Rajshahi,rajshahi,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/rajshahi/,1,1,yes
+city,452,Rangpur,rangpur,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/rangpur/,1,1,yes
+city,15282,Sylhet,sylhet,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/sylhet/,1,1,yes
+city,453,Sylhet Bangladesh,sylhet-bangladesh,441,Bangladesh,Asia,Southern Asia,https://traveltourcare.com/bangladesh/sylhet-bangladesh/,0,0,no
+city,455,Babruysk,babruysk,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/babruysk/,1,1,yes
+city,456,Baranavichy,baranavichy,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/baranavichy/,1,1,yes
+city,457,Barysaw,barysaw,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/barysaw/,1,1,yes
+city,458,Brest,brest,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/brest/,1,1,yes
+city,459,Homiel,homiel,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/homiel/,1,1,yes
+city,460,Hrodna,hrodna,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/hrodna/,1,1,yes
+city,461,Minsk,minsk,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/minsk/,1,1,yes
+city,462,Mogilev,mogilev,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/mogilev/,1,1,yes
+city,463,Pinsk,pinsk,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/pinsk/,1,1,yes
+city,464,Vitebsk,vitebsk,454,Belarus,Europe,Eastern Europe,https://traveltourcare.com/belarus/vitebsk/,1,1,yes
+city,466,Anderlecht,anderlecht,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/anderlecht/,1,1,yes
+city,467,Antwerp,antwerp,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/antwerp/,2,2,yes
+city,468,Bruges,bruges,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/bruges/,2,2,yes
+city,469,Brussels,brussels,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/brussels/,2,2,yes
+city,470,Charleroi,charleroi,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/charleroi/,2,2,yes
+city,471,Genk,genk,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/genk/,1,1,yes
+city,472,Ghent,ghent,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/ghent/,2,2,yes
+city,473,Kortrijk,kortrijk,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/kortrijk/,1,1,yes
+city,474,Leuven,leuven,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/leuven/,1,1,yes
+city,475,Liege,liege,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/liege/,1,1,yes
+city,476,Mechelen,mechelen,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/mechelen/,1,1,yes
+city,477,Namur,namur,465,Belgium,Europe,Western Europe,https://traveltourcare.com/belgium/namur/,1,1,yes
+city,479,Cochabamba,cochabamba,478,Bolivia,South America,Andean Region,https://traveltourcare.com/bolivia/cochabamba/,1,1,yes
+city,480,El Alto,el-alto,478,Bolivia,South America,Andean Region,https://traveltourcare.com/bolivia/el-alto/,1,1,yes
+city,481,La Paz,la-paz,478,Bolivia,South America,Andean Region,https://traveltourcare.com/bolivia/la-paz/,1,1,yes
+city,482,Oruro,oruro,478,Bolivia,South America,Andean Region,https://traveltourcare.com/bolivia/oruro/,1,1,yes
+city,483,Potosi,potosi,478,Bolivia,South America,Andean Region,https://traveltourcare.com/bolivia/potosi/,2,2,yes
+city,484,Santa Cruz De La Sierra,santa-cruz-de-la-sierra,478,Bolivia,South America,Andean Region,https://traveltourcare.com/bolivia/santa-cruz-de-la-sierra/,1,1,yes
+city,485,Sucre,sucre,478,Bolivia,South America,Andean Region,https://traveltourcare.com/bolivia/sucre/,1,1,yes
+city,486,Tarija,tarija,478,Bolivia,South America,Andean Region,https://traveltourcare.com/bolivia/tarija/,1,1,yes
+city,488,Banja Luka,banja-luka,487,Bosnia,Europe,Southern Europe,https://traveltourcare.com/bosnia/banja-luka/,1,1,yes
+city,489,Bijeljina,bijeljina,487,Bosnia,Europe,Southern Europe,https://traveltourcare.com/bosnia/bijeljina/,1,1,yes
+city,490,Mostar,mostar,487,Bosnia,Europe,Southern Europe,https://traveltourcare.com/bosnia/mostar/,1,1,yes
+city,491,Prijedor,prijedor,487,Bosnia,Europe,Southern Europe,https://traveltourcare.com/bosnia/prijedor/,1,1,yes
+city,492,Tuzla,tuzla,487,Bosnia,Europe,Southern Europe,https://traveltourcare.com/bosnia/tuzla/,1,1,yes
+city,493,Zenica,zenica,487,Bosnia,Europe,Southern Europe,https://traveltourcare.com/bosnia/zenica/,1,1,yes
+city,495,Francistown,francistown,494,Botswana,Africa,Southern Africa,https://traveltourcare.com/botswana/francistown/,1,1,yes
+city,496,Gaborone,gaborone,494,Botswana,Africa,Southern Africa,https://traveltourcare.com/botswana/gaborone/,1,1,yes
+city,497,Mahalapye Botswana,mahalapye-botswana,494,Botswana,Africa,Southern Africa,https://traveltourcare.com/botswana/mahalapye-botswana/,1,1,yes
+city,498,Maun,maun,494,Botswana,Africa,Southern Africa,https://traveltourcare.com/botswana/maun/,1,1,yes
+city,499,Mochudi,mochudi,494,Botswana,Africa,Southern Africa,https://traveltourcare.com/botswana/mochudi/,1,1,yes
+city,500,Molepolole,molepolole,494,Botswana,Africa,Southern Africa,https://traveltourcare.com/botswana/molepolole/,1,1,yes
+city,501,Selebi Phikwe Botswana,selebi-phikwe-botswana,494,Botswana,Africa,Southern Africa,https://traveltourcare.com/botswana/selebi-phikwe-botswana/,1,1,yes
+city,502,Serowe,serowe,494,Botswana,Africa,Southern Africa,https://traveltourcare.com/botswana/serowe/,1,1,yes
+city,504,Belem,belem,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/belem/,1,1,yes
+city,505,Belo Horizonte,belo-horizonte,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/belo-horizonte/,1,1,yes
+city,506,Brasilia,brasilia,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/brasilia/,1,1,yes
+city,507,Campinas,campinas,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/campinas/,1,1,yes
+city,508,Curitiba,curitiba,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/curitiba/,1,1,yes
+city,509,Goiania,goiania,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/goiania/,1,1,yes
+city,510,Guarulhos,guarulhos,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/guarulhos/,1,1,yes
+city,511,Joao Pessoa,joao-pessoa,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/joao-pessoa/,1,1,yes
+city,512,Maceio,maceio,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/maceio/,1,1,yes
+city,513,Natal,natal,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/natal/,1,1,yes
+city,514,Recife,recife,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/recife/,1,1,yes
+city,515,Ribeirao Preto,ribeirao-preto,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/ribeirao-preto/,1,1,yes
+city,516,Rio De Janeiro,rio-de-janeiro,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/rio-de-janeiro/,1,1,yes
+city,517,Salvador,salvador,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/salvador/,1,1,yes
+city,518,Sao Luis,sao-luis,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/sao-luis/,1,1,yes
+city,519,Sao Paulo,sao-paulo,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/sao-paulo/,1,1,yes
+city,520,Sorocaba,sorocaba,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/sorocaba/,1,1,yes
+city,521,Teresina,teresina,503,Brazil,South America,Brazil,https://traveltourcare.com/brazil/teresina/,1,1,yes
+city,523,Plovdiv,plovdiv,522,Bulgaria,Europe,Eastern Europe,https://traveltourcare.com/bulgaria/plovdiv/,1,1,yes
+city,524,Ruse,ruse,522,Bulgaria,Europe,Eastern Europe,https://traveltourcare.com/bulgaria/ruse/,1,1,yes
+city,525,Sofia,sofia,522,Bulgaria,Europe,Eastern Europe,https://traveltourcare.com/bulgaria/sofia/,1,1,yes
+city,526,Stara Zagora,stara-zagora,522,Bulgaria,Europe,Eastern Europe,https://traveltourcare.com/bulgaria/stara-zagora/,1,1,yes
+city,527,Varna,varna,522,Bulgaria,Europe,Eastern Europe,https://traveltourcare.com/bulgaria/varna/,1,1,yes
+city,531,Toronto,toronto,530,Canada,North America,Northern America,https://traveltourcare.com/canada/toronto/,1,1,yes
+city,532,Vancouver,vancouver,530,Canada,North America,Northern America,https://traveltourcare.com/canada/vancouver/,1,1,yes
+city,534,Santiago,santiago,533,Chile,South America,Southern Cone,https://traveltourcare.com/chile/santiago/,2,2,yes
+city,536,Baoding,baoding,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/baoding/,1,1,yes
+city,537,Baotou,baotou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/baotou/,6,6,yes
+city,538,Beijing,beijing,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/beijing/,7,7,yes
+city,539,Changchun,changchun,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/changchun/,2,2,yes
+city,540,Changsha,changsha,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/changsha/,7,7,yes
+city,541,Changzho,changzho,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/changzho/,2,2,yes
+city,15335,Changzhou,changzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/changzhou/,0,0,no
+city,542,Chengdu,chengdu,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/chengdu/,6,6,yes
+city,543,Chongqing,chongqing,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/chongqing/,7,7,yes
+city,544,Dalian,dalian,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/dalian/,7,7,yes
+city,545,Datong,datong,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/datong/,7,7,yes
+city,546,Dongguan,dongguan,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/dongguan/,1,1,yes
+city,547,Fuzhou,fuzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/fuzhou/,1,1,yes
+city,548,Guangzhou,guangzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/guangzhou/,7,7,yes
+city,549,Guiyang,guiyang,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/guiyang/,7,7,yes
+city,550,Handan,handan,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/handan/,7,7,yes
+city,551,Hangzhou,hangzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/hangzhou/,1,1,yes
+city,552,Harbin,harbin,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/harbin/,2,2,yes
+city,553,Hefei,hefei,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/hefei/,7,7,yes
+city,554,Jinan,jinan,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/jinan/,1,1,yes
+city,555,Kunming,kunming,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/kunming/,1,1,yes
+city,556,Lanzhou,lanzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/lanzhou/,2,2,yes
+city,557,Lijiang,lijiang,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/lijiang/,7,7,yes
+city,558,Linyi,linyi,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/linyi/,7,7,yes
+city,559,Liuzhou,liuzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/liuzhou/,1,1,yes
+city,560,Luoyang,luoyang,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/luoyang/,7,7,yes
+city,561,Nanchang,nanchang,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/nanchang/,7,7,yes
+city,562,Nanjing,nanjing,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/nanjing/,7,7,yes
+city,563,Nanning,nanning,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/nanning/,8,8,yes
+city,564,Nantong,nantong,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/nantong/,7,7,yes
+city,565,Qingdao,qingdao,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/qingdao/,6,6,yes
+city,566,Shanghai,shanghai,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/shanghai/,8,8,yes
+city,567,Shantou,shantou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/shantou/,1,1,yes
+city,568,Shaoxing,shaoxing,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/shaoxing/,7,7,yes
+city,569,Shenyang,shenyang,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/shenyang/,1,1,yes
+city,570,Shenzhen,shenzhen,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/shenzhen/,7,7,yes
+city,571,Shigatse,shigatse,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/shigatse/,2,2,yes
+city,572,Shijiazhuang,shijiazhuang,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/shijiazhuang/,2,2,yes
+city,573,Suzhou,suzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/suzhou/,1,1,yes
+city,574,Taiyuan,taiyuan,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/taiyuan/,2,2,yes
+city,575,Tangshan,tangshan,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/tangshan/,1,1,yes
+city,576,Weifang,weifang,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/weifang/,1,1,yes
+city,577,Wenzhou,wenzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/wenzhou/,2,2,yes
+city,578,Wuhan,wuhan,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/wuhan/,7,7,yes
+city,579,Wuxi,wuxi,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/wuxi/,2,2,yes
+city,580,Xian,xian,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/xian/,5,5,yes
+city,15333,Xi’an,xian-china,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/xian-china/,6,6,yes
+city,581,Yantai,yantai,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/yantai/,6,6,yes
+city,582,Zhengzhou,zhengzhou,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/zhengzhou/,1,1,yes
+city,583,Zhongshan,zhongshan,535,China,Asia,Eastern Asia,https://traveltourcare.com/china/zhongshan/,1,1,yes
+city,586,Alajuela Costa Rica,alajuela-costa-rica,585,Costa Rica,North America,Central America,https://traveltourcare.com/costa-rica/alajuela-costa-rica/,1,1,yes
+city,587,Cartago,cartago,585,Costa Rica,North America,Central America,https://traveltourcare.com/costa-rica/cartago/,1,1,yes
+city,588,Heredia,heredia,585,Costa Rica,North America,Central America,https://traveltourcare.com/costa-rica/heredia/,1,1,yes
+city,589,Limon Costa Rica,limon-costa-rica,585,Costa Rica,North America,Central America,https://traveltourcare.com/costa-rica/limon-costa-rica/,1,1,yes
+city,590,Puntarenas,puntarenas,585,Costa Rica,North America,Central America,https://traveltourcare.com/costa-rica/puntarenas/,1,1,yes
+city,591,San Jose,san-jose,585,Costa Rica,North America,Central America,https://traveltourcare.com/costa-rica/san-jose/,1,1,yes
+city,592,Turrialba,turrialba,585,Costa Rica,North America,Central America,https://traveltourcare.com/costa-rica/turrialba/,1,1,yes
+city,594,Dubrovnik,dubrovnik,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/dubrovnik/,1,1,yes
+city,595,Karlovac,karlovac,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/karlovac/,1,1,yes
+city,596,Osijek,osijek,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/osijek/,1,1,yes
+city,597,Pula,pula,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/pula/,1,1,yes
+city,598,Rijeka,rijeka,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/rijeka/,1,1,yes
+city,599,Sibenik,sibenik,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/sibenik/,1,1,yes
+city,600,Slavonski Brod,slavonski-brod,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/slavonski-brod/,2,2,yes
+city,601,Split,split,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/split/,1,1,yes
+city,602,Varazdin,varazdin,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/varazdin/,1,1,yes
+city,603,Velika Gorica,velika-gorica,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/velika-gorica/,1,1,yes
+city,604,Zagreb,zagreb,593,Croatia,Europe,Southern Europe,https://traveltourcare.com/croatia/zagreb/,1,1,yes
+city,606,Famagusta,famagusta,605,Cyprus,Asia,Western Asia,https://traveltourcare.com/cyprus/famagusta/,1,1,yes
+city,607,Lakatamia,lakatamia,605,Cyprus,Asia,Western Asia,https://traveltourcare.com/cyprus/lakatamia/,1,1,yes
+city,608,Limassol,limassol,605,Cyprus,Asia,Western Asia,https://traveltourcare.com/cyprus/limassol/,1,1,yes
+city,609,Nicosia,nicosia,605,Cyprus,Asia,Western Asia,https://traveltourcare.com/cyprus/nicosia/,1,1,yes
+city,610,Paphos,paphos,605,Cyprus,Asia,Western Asia,https://traveltourcare.com/cyprus/paphos/,1,1,yes
+city,611,Paralimni Cyprus,paralimni-cyprus,605,Cyprus,Asia,Western Asia,https://traveltourcare.com/cyprus/paralimni-cyprus/,1,1,yes
+city,612,Strovolos,strovolos,605,Cyprus,Asia,Western Asia,https://traveltourcare.com/cyprus/strovolos/,1,1,yes
+city,614,Brno,brno,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/brno/,1,1,yes
+city,615,Liberec,liberec,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/liberec/,1,1,yes
+city,616,Olomouc,olomouc,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/olomouc/,1,1,yes
+city,617,Ostrava,ostrava,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/ostrava/,1,1,yes
+city,618,Pardubice,pardubice,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/pardubice/,1,1,yes
+city,619,Pilsen,pilsen,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/pilsen/,1,1,yes
+city,620,Prague,prague,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/prague/,1,1,yes
+city,621,Teplice,teplice,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/teplice/,1,1,yes
+city,622,Zlin,zlin,613,Czechia,Europe,Eastern Europe,https://traveltourcare.com/czechia/zlin/,1,1,yes
+city,624,Aalborg,aalborg,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/aalborg/,1,1,yes
+city,625,Aarhus,aarhus,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/aarhus/,1,1,yes
+city,626,Copenhagen,copenhagen,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/copenhagen/,1,1,yes
+city,627,Esbjerg,esbjerg,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/esbjerg/,1,1,yes
+city,628,Herning,herning,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/herning/,1,1,yes
+city,629,Horsens,horsens,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/horsens/,1,1,yes
+city,630,Kolding,kolding,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/kolding/,1,1,yes
+city,631,Odense,odense,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/odense/,1,1,yes
+city,632,Randers,randers,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/randers/,1,1,yes
+city,633,Vejle,vejle,623,Denmark,Europe,Northern Europe,https://traveltourcare.com/denmark/vejle/,1,1,yes
+city,637,Al Jizah,al-jizah,636,Egypt,Africa,Northern Africa,https://traveltourcare.com/egypt/al-jizah/,1,1,yes
+city,638,Alexandria,alexandria,636,Egypt,Africa,Northern Africa,https://traveltourcare.com/egypt/alexandria/,1,1,yes
+city,639,Asyut,asyut,636,Egypt,Africa,Northern Africa,https://traveltourcare.com/egypt/asyut/,1,1,yes
+city,640,Giza,giza,636,Egypt,Africa,Northern Africa,https://traveltourcare.com/egypt/giza/,2,2,yes
+city,641,Mansoura,mansoura,636,Egypt,Africa,Northern Africa,https://traveltourcare.com/egypt/mansoura/,1,1,yes
+city,642,Port Said,port-said,636,Egypt,Africa,Northern Africa,https://traveltourcare.com/egypt/port-said/,1,1,yes
+city,643,Shubra El Kheima,shubra-el-kheima,636,Egypt,Africa,Northern Africa,https://traveltourcare.com/egypt/shubra-el-kheima/,1,1,yes
+city,645,Ahuachapan,ahuachapan,644,El Salvador,North America,Central America,https://traveltourcare.com/el-salvador/ahuachapan/,1,1,yes
+city,646,Apopa,apopa,644,El Salvador,North America,Central America,https://traveltourcare.com/el-salvador/apopa/,1,1,yes
+city,647,Mejicanos,mejicanos,644,El Salvador,North America,Central America,https://traveltourcare.com/el-salvador/mejicanos/,1,1,yes
+city,648,San Salvador,san-salvador,644,El Salvador,North America,Central America,https://traveltourcare.com/el-salvador/san-salvador/,1,1,yes
+city,649,Santa Ana,santa-ana,644,El Salvador,North America,Central America,https://traveltourcare.com/el-salvador/santa-ana/,1,1,yes
+city,650,Soyapango,soyapango,644,El Salvador,North America,Central America,https://traveltourcare.com/el-salvador/soyapango/,1,1,yes
+city,653,Johvi,johvi,652,Estonia,Europe,Northern Europe,https://traveltourcare.com/estonia/johvi/,1,1,yes
+city,654,Kuressaare,kuressaare,652,Estonia,Europe,Northern Europe,https://traveltourcare.com/estonia/kuressaare/,1,1,yes
+city,655,Maardu,maardu,652,Estonia,Europe,Northern Europe,https://traveltourcare.com/estonia/maardu/,1,1,yes
+city,656,Narva,narva,652,Estonia,Europe,Northern Europe,https://traveltourcare.com/estonia/narva/,1,1,yes
+city,657,Tartu,tartu,652,Estonia,Europe,Northern Europe,https://traveltourcare.com/estonia/tartu/,1,1,yes
+city,660,Espoo,espoo,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/espoo/,2,2,yes
+city,661,Helsinki,helsinki,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/helsinki/,2,2,yes
+city,662,Joensuu,joensuu,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/joensuu/,3,3,yes
+city,663,Kuopio,kuopio,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/kuopio/,1,1,yes
+city,664,Lahti,lahti,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/lahti/,1,1,yes
+city,665,Oulu,oulu,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/oulu/,1,1,yes
+city,666,Pori,pori,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/pori/,1,1,yes
+city,667,Rovaniemi,rovaniemi,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/rovaniemi/,1,1,yes
+city,668,Tampere,tampere,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/tampere/,2,2,yes
+city,669,Turku,turku,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/turku/,2,2,yes
+city,670,Vantaa,vantaa,659,Finland,Europe,Northern Europe,https://traveltourcare.com/finland/vantaa/,2,2,yes
+city,672,Amiens,amiens,671,France,Europe,Western Europe,https://traveltourcare.com/france/amiens/,1,1,yes
+city,673,Angers,angers,671,France,Europe,Western Europe,https://traveltourcare.com/france/angers/,1,1,yes
+city,674,Bordeaux,bordeaux,671,France,Europe,Western Europe,https://traveltourcare.com/france/bordeaux/,2,2,yes
+city,675,Clermont Ferrand,clermont-ferrand,671,France,Europe,Western Europe,https://traveltourcare.com/france/clermont-ferrand/,0,0,no
+city,15342,Clermont-Ferrand,clermont-ferrand-france,671,France,Europe,Western Europe,https://traveltourcare.com/france/clermont-ferrand-france/,1,1,yes
+city,676,Dijon,dijon,671,France,Europe,Western Europe,https://traveltourcare.com/france/dijon/,1,1,yes
+city,677,Grenoble,grenoble,671,France,Europe,Western Europe,https://traveltourcare.com/france/grenoble/,1,1,yes
+city,678,Le Havre,le-havre,671,France,Europe,Western Europe,https://traveltourcare.com/france/le-havre/,1,1,yes
+city,679,Lille,lille,671,France,Europe,Western Europe,https://traveltourcare.com/france/lille/,2,2,yes
+city,680,Lyon,lyon,671,France,Europe,Western Europe,https://traveltourcare.com/france/lyon/,2,2,yes
+city,681,Marseille,marseille,671,France,Europe,Western Europe,https://traveltourcare.com/france/marseille/,2,2,yes
+city,682,Montpellier,montpellier,671,France,Europe,Western Europe,https://traveltourcare.com/france/montpellier/,2,2,yes
+city,683,Nancy,nancy,671,France,Europe,Western Europe,https://traveltourcare.com/france/nancy/,1,1,yes
+city,684,Nantes,nantes,671,France,Europe,Western Europe,https://traveltourcare.com/france/nantes/,2,2,yes
+city,685,Nice,nice,671,France,Europe,Western Europe,https://traveltourcare.com/france/nice/,2,2,yes
+city,686,Nimes,nimes,671,France,Europe,Western Europe,https://traveltourcare.com/france/nimes/,1,1,yes
+city,687,Orleans,orleans,671,France,Europe,Western Europe,https://traveltourcare.com/france/orleans/,1,1,yes
+city,688,Paris,paris,671,France,Europe,Western Europe,https://traveltourcare.com/france/paris/,2,2,yes
+city,689,Reims,reims,671,France,Europe,Western Europe,https://traveltourcare.com/france/reims/,1,1,yes
+city,690,Rennes,rennes,671,France,Europe,Western Europe,https://traveltourcare.com/france/rennes/,1,1,yes
+city,691,Rouen,rouen,671,France,Europe,Western Europe,https://traveltourcare.com/france/rouen/,1,1,yes
+city,692,Strasbourg,strasbourg,671,France,Europe,Western Europe,https://traveltourcare.com/france/strasbourg/,2,2,yes
+city,693,Toulouse,toulouse,671,France,Europe,Western Europe,https://traveltourcare.com/france/toulouse/,2,2,yes
+city,697,Atlanta Georgia,atlanta-georgia,696,Georgia,Asia,Western Asia,https://traveltourcare.com/georgia/atlanta-georgia/,2,2,yes
+city,15292,Augusta,augusta,696,Georgia,Asia,Western Asia,https://traveltourcare.com/georgia/augusta/,1,1,yes
+city,698,Augusta Georgia,augusta-georgia,696,Georgia,Asia,Western Asia,https://traveltourcare.com/georgia/augusta-georgia/,0,0,no
+city,699,Columbus Georgia,columbus-georgia,696,Georgia,Asia,Western Asia,https://traveltourcare.com/georgia/columbus-georgia/,1,1,yes
+city,15291,Savannah,savannah,696,Georgia,Asia,Western Asia,https://traveltourcare.com/georgia/savannah/,1,1,yes
+city,700,Savannah Georgia,savannah-georgia,696,Georgia,Asia,Western Asia,https://traveltourcare.com/georgia/savannah-georgia/,0,0,no
+city,702,Aachen,aachen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/aachen/,1,1,yes
+city,703,Augsburg,augsburg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/augsburg/,1,1,yes
+city,704,Berlin,berlin,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/berlin/,1,1,yes
+city,705,Bielefeld,bielefeld,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/bielefeld/,0,0,no
+city,706,Bochum,bochum,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/bochum/,1,1,yes
+city,707,Bonn,bonn,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/bonn/,1,1,yes
+city,708,Bottrop,bottrop,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/bottrop/,1,1,yes
+city,709,Braunschweig,braunschweig,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/braunschweig/,1,1,yes
+city,710,Bremen,bremen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/bremen/,1,1,yes
+city,711,Chemnitz,chemnitz,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/chemnitz/,1,1,yes
+city,712,Cologne,cologne,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/cologne/,1,1,yes
+city,713,Dortmund,dortmund,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/dortmund/,1,1,yes
+city,714,Dresden,dresden,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/dresden/,1,1,yes
+city,715,Duisburg,duisburg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/duisburg/,1,1,yes
+city,716,Dusseldorf,dusseldorf,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/dusseldorf/,1,1,yes
+city,717,Erfurt,erfurt,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/erfurt/,1,1,yes
+city,718,Erlangen,erlangen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/erlangen/,1,1,yes
+city,719,Essen,essen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/essen/,1,1,yes
+city,720,Frankfurt,frankfurt,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/frankfurt/,1,1,yes
+city,721,Freiburg,freiburg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/freiburg/,1,1,yes
+city,722,Gelsenkirchen,gelsenkirchen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/gelsenkirchen/,1,1,yes
+city,723,Hagen,hagen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/hagen/,1,1,yes
+city,724,Halle,halle,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/halle/,1,1,yes
+city,725,Hamburg,hamburg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/hamburg/,1,1,yes
+city,726,Hamm,hamm,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/hamm/,1,1,yes
+city,727,Hanover,hanover,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/hanover/,1,1,yes
+city,728,Heidelberg,heidelberg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/heidelberg/,1,1,yes
+city,729,Ingolstadt,ingolstadt,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/ingolstadt/,1,1,yes
+city,730,Jena,jena,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/jena/,1,1,yes
+city,731,Kiel,kiel,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/kiel/,1,1,yes
+city,732,Krefeld,krefeld,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/krefeld/,1,1,yes
+city,733,Leipzig,leipzig,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/leipzig/,1,1,yes
+city,734,Leverkusen,leverkusen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/leverkusen/,2,2,yes
+city,735,Lubeck,lubeck,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/lubeck/,1,1,yes
+city,736,Magdeburg,magdeburg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/magdeburg/,1,1,yes
+city,737,Mainz,mainz,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/mainz/,1,1,yes
+city,738,Mannheim,mannheim,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/mannheim/,1,1,yes
+city,739,Monchengladbach,monchengladbach,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/monchengladbach/,1,1,yes
+city,740,Munich,munich,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/munich/,1,1,yes
+city,741,Nuremberg,nuremberg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/nuremberg/,1,1,yes
+city,742,Oberhausen,oberhausen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/oberhausen/,1,1,yes
+city,743,Paderborn,paderborn,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/paderborn/,1,1,yes
+city,744,Potsdam,potsdam,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/potsdam/,1,1,yes
+city,745,Regensburg,regensburg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/regensburg/,1,1,yes
+city,746,Solingen,solingen,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/solingen/,1,1,yes
+city,747,Stuttgart,stuttgart,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/stuttgart/,2,2,yes
+city,748,Trier,trier,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/trier/,1,1,yes
+city,749,Wuppertal,wuppertal,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/wuppertal/,1,1,yes
+city,750,Wurzburg,wurzburg,701,Germany,Europe,Western Europe,https://traveltourcare.com/germany/wurzburg/,1,1,yes
+city,752,Athens,athens,751,Greece,Europe,Southern Europe,https://traveltourcare.com/greece/athens/,1,1,yes
+city,753,Larissa,larissa,751,Greece,Europe,Southern Europe,https://traveltourcare.com/greece/larissa/,1,1,yes
+city,754,Patras,patras,751,Greece,Europe,Southern Europe,https://traveltourcare.com/greece/patras/,1,1,yes
+city,755,Piraeus,piraeus,751,Greece,Europe,Southern Europe,https://traveltourcare.com/greece/piraeus/,2,2,yes
+city,756,Thessaloniki,thessaloniki,751,Greece,Europe,Southern Europe,https://traveltourcare.com/greece/thessaloniki/,1,1,yes
+city,758,Chichicastenango,chichicastenango,757,Guatemala,North America,Central America,https://traveltourcare.com/guatemala/chichicastenango/,1,1,yes
+city,759,Escuintla,escuintla,757,Guatemala,North America,Central America,https://traveltourcare.com/guatemala/escuintla/,1,1,yes
+city,760,Guatemala City,guatemala-city,757,Guatemala,North America,Central America,https://traveltourcare.com/guatemala/guatemala-city/,1,1,yes
+city,761,Mixco,mixco,757,Guatemala,North America,Central America,https://traveltourcare.com/guatemala/mixco/,1,1,yes
+city,762,Quetzaltenango,quetzaltenango,757,Guatemala,North America,Central America,https://traveltourcare.com/guatemala/quetzaltenango/,1,1,yes
+city,766,Georgetown,georgetown,765,Guyana,South America,Northern South America,https://traveltourcare.com/guyana/georgetown/,1,1,yes
+city,769,Catacamas,catacamas,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/catacamas/,1,1,yes
+city,770,Choloma,choloma,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/choloma/,1,1,yes
+city,771,Choluteca,choluteca,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/choluteca/,1,1,yes
+city,772,Danli,danli,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/danli/,2,2,yes
+city,773,El Progreso,el-progreso,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/el-progreso/,1,1,yes
+city,774,Juticalpa,juticalpa,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/juticalpa/,1,1,yes
+city,775,La Ceiba,la-ceiba,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/la-ceiba/,1,1,yes
+city,776,La Lima,la-lima,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/la-lima/,1,1,yes
+city,777,San Pedro Sula,san-pedro-sula,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/san-pedro-sula/,1,1,yes
+city,778,Tegucigalpa,tegucigalpa,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/tegucigalpa/,1,1,yes
+city,779,Tela,tela,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/tela/,1,1,yes
+city,780,Tocoa,tocoa,768,Honduras,North America,Central America,https://traveltourcare.com/honduras/tocoa/,1,1,yes
+city,782,Central Hong Kong,central-hong-kong,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/central-hong-kong/,1,1,yes
+city,783,Cheung Chau,cheung-chau,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/cheung-chau/,1,1,yes
+city,784,Cheung Sha Wan,cheung-sha-wan,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/cheung-sha-wan/,1,1,yes
+city,785,Kowloon,kowloon,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/kowloon/,1,1,yes
+city,786,Kowloon City,kowloon-city,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/kowloon-city/,1,1,yes
+city,787,Kwai Chung,kwai-chung,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/kwai-chung/,1,1,yes
+city,788,Lantau Island,lantau-island,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/lantau-island/,1,1,yes
+city,789,Ping Shan,ping-shan,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/ping-shan/,1,1,yes
+city,790,Repulse Bay,repulse-bay,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/repulse-bay/,1,1,yes
+city,791,Sai Kung,sai-kung,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/sai-kung/,1,1,yes
+city,792,Sham Shui Po,sham-shui-po,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/sham-shui-po/,1,1,yes
+city,793,Shau Kei Wan,shau-kei-wan,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/shau-kei-wan/,1,1,yes
+city,794,Tuen Mun,tuen-mun,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/tuen-mun/,1,1,yes
+city,795,Wan Chai,wan-chai,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/wan-chai/,1,1,yes
+city,796,Yau Tsim Mong,yau-tsim-mong,781,Hong Kong,Asia,Eastern Asia,https://traveltourcare.com/hong-kong/yau-tsim-mong/,1,1,yes
+city,798,Budapest,budapest,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/budapest/,1,1,yes
+city,799,Debrecen,debrecen,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/debrecen/,1,1,yes
+city,800,Gyor,gyor,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/gyor/,1,1,yes
+city,801,Kecskemet,kecskemet,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/kecskemet/,1,1,yes
+city,802,Miskolc,miskolc,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/miskolc/,2,2,yes
+city,803,Nyiregyhaza,nyiregyhaza,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/nyiregyhaza/,1,1,yes
+city,804,Pecs,pecs,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/pecs/,1,1,yes
+city,805,Sopron,sopron,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/sopron/,2,2,yes
+city,806,Szeged,szeged,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/szeged/,1,1,yes
+city,807,Szekesfehervar,szekesfehervar,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/szekesfehervar/,1,1,yes
+city,808,Szolnok,szolnok,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/szolnok/,1,1,yes
+city,809,Szombathely,szombathely,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/szombathely/,1,1,yes
+city,810,Veszprem,veszprem,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/veszprem/,1,1,yes
+city,811,Zalaegerszeg,zalaegerszeg,797,Hungary,Europe,Eastern Europe,https://traveltourcare.com/hungary/zalaegerszeg/,1,1,yes
+city,813,Akureyri,akureyri,812,Iceland,Europe,Northern Europe,https://traveltourcare.com/iceland/akureyri/,1,1,yes
+city,814,Akureyri Iceland,akureyri-iceland,812,Iceland,Europe,Northern Europe,https://traveltourcare.com/iceland/akureyri-iceland/,1,1,yes
+city,815,Hafnarfjordur,hafnarfjordur,812,Iceland,Europe,Northern Europe,https://traveltourcare.com/iceland/hafnarfjordur/,1,1,yes
+city,15302,Hafnarfjörður,hafnarfjordur-iceland,812,Iceland,Europe,Northern Europe,https://traveltourcare.com/iceland/hafnarfjordur-iceland/,1,1,yes
+city,816,Kopavogur,kopavogur,812,Iceland,Europe,Northern Europe,https://traveltourcare.com/iceland/kopavogur/,2,2,yes
+city,817,Reykjavik,reykjavik,812,Iceland,Europe,Northern Europe,https://traveltourcare.com/iceland/reykjavik/,2,2,yes
+city,819,Agra,agra,818,India,Asia,Southern Asia,https://traveltourcare.com/india/agra/,1,1,yes
+city,820,Ahmedabad,ahmedabad,818,India,Asia,Southern Asia,https://traveltourcare.com/india/ahmedabad/,1,1,yes
+city,821,Amritsar,amritsar,818,India,Asia,Southern Asia,https://traveltourcare.com/india/amritsar/,1,1,yes
+city,822,Bengaluru,bengaluru,818,India,Asia,Southern Asia,https://traveltourcare.com/india/bengaluru/,1,1,yes
+city,823,Bhopal,bhopal,818,India,Asia,Southern Asia,https://traveltourcare.com/india/bhopal/,1,1,yes
+city,824,Chennai,chennai,818,India,Asia,Southern Asia,https://traveltourcare.com/india/chennai/,1,1,yes
+city,825,Coimbatore,coimbatore,818,India,Asia,Southern Asia,https://traveltourcare.com/india/coimbatore/,1,1,yes
+city,826,Faridabad,faridabad,818,India,Asia,Southern Asia,https://traveltourcare.com/india/faridabad/,1,1,yes
+city,827,Gwalior,gwalior,818,India,Asia,Southern Asia,https://traveltourcare.com/india/gwalior/,1,1,yes
+city,828,Hyderabad,hyderabad,818,India,Asia,Southern Asia,https://traveltourcare.com/india/hyderabad/,1,1,yes
+city,829,Indore,indore,818,India,Asia,Southern Asia,https://traveltourcare.com/india/indore/,1,1,yes
+city,830,Jaipur,jaipur,818,India,Asia,Southern Asia,https://traveltourcare.com/india/jaipur/,1,1,yes
+city,831,Jodhpur,jodhpur,818,India,Asia,Southern Asia,https://traveltourcare.com/india/jodhpur/,1,1,yes
+city,832,Kanpur,kanpur,818,India,Asia,Southern Asia,https://traveltourcare.com/india/kanpur/,1,1,yes
+city,833,Kochi,kochi,818,India,Asia,Southern Asia,https://traveltourcare.com/india/kochi/,1,1,yes
+city,834,Kolkata,kolkata,818,India,Asia,Southern Asia,https://traveltourcare.com/india/kolkata/,1,1,yes
+city,835,Kota,kota,818,India,Asia,Southern Asia,https://traveltourcare.com/india/kota/,1,1,yes
+city,836,Lucknow,lucknow,818,India,Asia,Southern Asia,https://traveltourcare.com/india/lucknow/,1,1,yes
+city,837,Ludhiana,ludhiana,818,India,Asia,Southern Asia,https://traveltourcare.com/india/ludhiana/,1,1,yes
+city,838,Madurai,madurai,818,India,Asia,Southern Asia,https://traveltourcare.com/india/madurai/,1,1,yes
+city,839,Meerut,meerut,818,India,Asia,Southern Asia,https://traveltourcare.com/india/meerut/,1,1,yes
+city,840,Mumbai,mumbai,818,India,Asia,Southern Asia,https://traveltourcare.com/india/mumbai/,1,1,yes
+city,841,Nagpur,nagpur,818,India,Asia,Southern Asia,https://traveltourcare.com/india/nagpur/,1,1,yes
+city,842,Nashik,nashik,818,India,Asia,Southern Asia,https://traveltourcare.com/india/nashik/,1,1,yes
+city,843,Patna,patna,818,India,Asia,Southern Asia,https://traveltourcare.com/india/patna/,1,1,yes
+city,844,Pune,pune,818,India,Asia,Southern Asia,https://traveltourcare.com/india/pune/,1,1,yes
+city,845,Raipur,raipur,818,India,Asia,Southern Asia,https://traveltourcare.com/india/raipur/,1,1,yes
+city,846,Salem,salem,818,India,Asia,Southern Asia,https://traveltourcare.com/india/salem/,1,1,yes
+city,847,Surat,surat,818,India,Asia,Southern Asia,https://traveltourcare.com/india/surat/,2,2,yes
+city,848,Vadodara,vadodara,818,India,Asia,Southern Asia,https://traveltourcare.com/india/vadodara/,1,1,yes
+city,849,Varanasi,varanasi,818,India,Asia,Southern Asia,https://traveltourcare.com/india/varanasi/,1,1,yes
+city,850,Vijayawada,vijayawada,818,India,Asia,Southern Asia,https://traveltourcare.com/india/vijayawada/,1,1,yes
+city,851,Visakhapatnam,visakhapatnam,818,India,Asia,Southern Asia,https://traveltourcare.com/india/visakhapatnam/,1,1,yes
+city,853,Balikpapan,balikpapan,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/balikpapan/,1,1,yes
+city,854,Bandung,bandung,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/bandung/,1,1,yes
+city,855,Batam,batam,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/batam/,1,1,yes
+city,856,Bekasi,bekasi,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/bekasi/,1,1,yes
+city,857,Depok City,depok-city,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/depok-city/,1,1,yes
+city,858,Jakarta,jakarta,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/jakarta/,0,0,no
+city,859,Lombok,lombok,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/lombok/,0,0,no
+city,860,Makassar,makassar,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/makassar/,1,1,yes
+city,861,Medan,medan,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/medan/,1,1,yes
+city,862,Palembang,palembang,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/palembang/,1,1,yes
+city,15341,Pekanbaru,pekanbaru,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/pekanbaru/,1,1,yes
+city,863,Samarinda,samarinda,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/samarinda/,1,1,yes
+city,864,Semarang,semarang,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/semarang/,1,1,yes
+city,865,Tangerang,tangerang,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/tangerang/,1,1,yes
+city,866,Tasikmalaya,tasikmalaya,852,Indonesia,Asia,South-Eastern Asia,https://traveltourcare.com/indonesia/tasikmalaya/,1,1,yes
+city,868,Abadan,abadan,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/abadan/,1,1,yes
+city,869,Ahvaz,ahvaz,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/ahvaz/,1,1,yes
+city,870,Amol,amol,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/amol/,1,1,yes
+city,871,Ardabil,ardabil,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/ardabil/,1,1,yes
+city,872,Bandar Abbas,bandar-abbas,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/bandar-abbas/,1,1,yes
+city,873,Birjand,birjand,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/birjand/,1,1,yes
+city,874,Bushehr,bushehr,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/bushehr/,1,1,yes
+city,875,Hamedan,hamedan,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/hamedan/,1,1,yes
+city,876,Isfahan,isfahan,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/isfahan/,1,1,yes
+city,877,Karaj,karaj,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/karaj/,1,1,yes
+city,878,Kerman,kerman,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/kerman/,1,1,yes
+city,879,Kermanshah,kermanshah,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/kermanshah/,1,1,yes
+city,880,Khorramabad,khorramabad,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/khorramabad/,1,1,yes
+city,881,Khorramshahr,khorramshahr,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/khorramshahr/,1,1,yes
+city,882,Malard,malard,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/malard/,1,1,yes
+city,883,Mashhad,mashhad,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/mashhad/,1,1,yes
+city,884,Neyshabur,neyshabur,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/neyshabur/,1,1,yes
+city,885,Qazvin,qazvin,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/qazvin/,1,1,yes
+city,886,Qom,qom,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/qom/,1,1,yes
+city,887,Rasht,rasht,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/rasht/,1,1,yes
+city,888,Sanandaj,sanandaj,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/sanandaj/,1,1,yes
+city,889,Semnan,semnan,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/semnan/,1,1,yes
+city,890,Shiraz,shiraz,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/shiraz/,1,1,yes
+city,891,Tabriz,tabriz,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/tabriz/,1,1,yes
+city,892,Tehran,tehran,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/tehran/,1,1,yes
+city,893,Urmia,urmia,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/urmia/,1,1,yes
+city,894,Yazd,yazd,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/yazd/,1,1,yes
+city,895,Zahedan,zahedan,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/zahedan/,1,1,yes
+city,896,Zanjan,zanjan,867,Iran,Asia,Southern Asia,https://traveltourcare.com/iran/zanjan/,1,1,yes
+city,898,Al Fallujah,al-fallujah,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/al-fallujah/,1,1,yes
+city,899,Amarah,amarah,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/amarah/,1,1,yes
+city,900,Baghdad,baghdad,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/baghdad/,1,1,yes
+city,901,Baqubah,baqubah,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/baqubah/,1,1,yes
+city,902,Basrah,basrah,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/basrah/,1,1,yes
+city,903,Erbil,erbil,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/erbil/,1,1,yes
+city,904,Hillah,hillah,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/hillah/,1,1,yes
+city,905,Kirkuk,kirkuk,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/kirkuk/,1,1,yes
+city,906,Mosul,mosul,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/mosul/,1,1,yes
+city,907,Najaf,najaf,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/najaf/,1,1,yes
+city,908,Nasiriyah,nasiriyah,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/nasiriyah/,1,1,yes
+city,909,Ramadi,ramadi,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/ramadi/,1,1,yes
+city,910,Samawah,samawah,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/samawah/,1,1,yes
+city,911,Sulaymaniyah,sulaymaniyah,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/sulaymaniyah/,1,1,yes
+city,912,Zakho,zakho,897,Iraq,Asia,Western Asia,https://traveltourcare.com/iraq/zakho/,1,1,yes
+city,914,Athlone,athlone,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/athlone/,1,1,yes
+city,915,Bray,bray,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/bray/,1,1,yes
+city,916,Cork,cork,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/cork/,1,1,yes
+city,917,Drogheda,drogheda,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/drogheda/,1,1,yes
+city,918,Dublin,dublin,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/dublin/,1,1,yes
+city,919,Dundalk,dundalk,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/dundalk/,1,1,yes
+city,920,Galway,galway,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/galway/,1,1,yes
+city,921,Limerick,limerick,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/limerick/,1,1,yes
+city,922,Munster,munster,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/munster/,1,1,yes
+city,923,Waterford,waterford,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/waterford/,1,1,yes
+city,924,Wexford,wexford,913,Ireland,Europe,Northern Europe,https://traveltourcare.com/ireland/wexford/,1,1,yes
+city,926,Ashdod,ashdod,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/ashdod/,1,1,yes
+city,927,Ashkelon,ashkelon,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/ashkelon/,1,1,yes
+city,928,Bat Yam,bat-yam,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/bat-yam/,1,1,yes
+city,929,Beer Sheva,beer-sheva,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/beer-sheva/,1,1,yes
+city,930,Beit Shemesh,beit-shemesh,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/beit-shemesh/,1,1,yes
+city,931,Bnei Brak,bnei-brak,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/bnei-brak/,0,0,no
+city,932,Haifa,haifa,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/haifa/,1,1,yes
+city,933,Herzliya,herzliya,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/herzliya/,1,1,yes
+city,934,Holon,holon,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/holon/,2,2,yes
+city,935,Jerusalem,jerusalem,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/jerusalem/,1,1,yes
+city,936,Netanya,netanya,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/netanya/,1,1,yes
+city,937,Petah Tikva,petah-tikva,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/petah-tikva/,1,1,yes
+city,938,Ramat Gan,ramat-gan,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/ramat-gan/,1,1,yes
+city,939,Rehovot,rehovot,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/rehovot/,1,1,yes
+city,940,Rishon Lezion,rishon-lezion,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/rishon-lezion/,1,1,yes
+city,941,Tel Aviv,tel-aviv,925,Israel,Asia,Western Asia,https://traveltourcare.com/israel/tel-aviv/,1,1,yes
+city,943,Bari,bari,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/bari/,1,1,yes
+city,944,Bergamo,bergamo,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/bergamo/,1,1,yes
+city,945,Bologna,bologna,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/bologna/,1,1,yes
+city,946,Bolzano,bolzano,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/bolzano/,1,1,yes
+city,947,Brescia,brescia,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/brescia/,1,1,yes
+city,948,Cagliari,cagliari,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/cagliari/,1,1,yes
+city,949,Caserta,caserta,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/caserta/,1,1,yes
+city,950,Catania,catania,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/catania/,1,1,yes
+city,951,Florence,florence,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/florence/,1,1,yes
+city,952,Foggia,foggia,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/foggia/,1,1,yes
+city,953,Genoa,genoa,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/genoa/,1,1,yes
+city,954,Laquila,laquila,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/laquila/,0,0,no
+city,955,Lecce,lecce,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/lecce/,1,1,yes
+city,956,Livorno,livorno,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/livorno/,1,1,yes
+city,957,Lucca,lucca,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/lucca/,1,1,yes
+city,15338,L’Aquila,laquila-italy,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/laquila-italy/,1,1,yes
+city,958,Milan,milan,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/milan/,1,1,yes
+city,959,Modena,modena,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/modena/,1,1,yes
+city,960,Naples,naples,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/naples/,1,1,yes
+city,961,Padua,padua,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/padua/,1,1,yes
+city,962,Palermo,palermo,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/palermo/,1,1,yes
+city,963,Parma,parma,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/parma/,1,1,yes
+city,964,Perugia,perugia,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/perugia/,1,1,yes
+city,965,Pescara,pescara,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/pescara/,1,1,yes
+city,966,Piacenza,piacenza,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/piacenza/,1,1,yes
+city,967,Pisa,pisa,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/pisa/,1,1,yes
+city,968,Pozzuoli,pozzuoli,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/pozzuoli/,1,1,yes
+city,969,Prato,prato,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/prato/,1,1,yes
+city,970,Ravenna,ravenna,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/ravenna/,2,2,yes
+city,971,Reggio Calabria,reggio-calabria,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/reggio-calabria/,1,1,yes
+city,972,Reggio Emilia,reggio-emilia,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/reggio-emilia/,1,1,yes
+city,973,Rimini,rimini,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/rimini/,1,1,yes
+city,974,Rome,rome,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/rome/,1,1,yes
+city,975,Salerno,salerno,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/salerno/,1,1,yes
+city,976,Sassari,sassari,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/sassari/,1,1,yes
+city,977,Siena,siena,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/siena/,1,1,yes
+city,978,Sorrento,sorrento,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/sorrento/,1,1,yes
+city,979,Trento,trento,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/trento/,1,1,yes
+city,980,Trieste,trieste,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/trieste/,1,1,yes
+city,981,Turin,turin,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/turin/,1,1,yes
+city,982,Udine,udine,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/udine/,1,1,yes
+city,983,Venice,venice,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/venice/,1,1,yes
+city,984,Vicenza,vicenza,942,Italy,Europe,Southern Europe,https://traveltourcare.com/italy/vicenza/,1,1,yes
+city,986,Kingston,kingston,985,Jamaica,North America,Caribbean,https://traveltourcare.com/jamaica/kingston/,1,1,yes
+city,988,Fukuoka,fukuoka,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/fukuoka/,1,1,yes
+city,989,Hamamatsu,hamamatsu,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/hamamatsu/,1,1,yes
+city,990,Himeji,himeji,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/himeji/,1,1,yes
+city,991,Hiroshima,hiroshima,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/hiroshima/,1,1,yes
+city,992,Kagoshima,kagoshima,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/kagoshima/,0,0,no
+city,993,Kawagoe,kawagoe,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/kawagoe/,1,1,yes
+city,994,Kawaguchi,kawaguchi,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/kawaguchi/,1,1,yes
+city,995,Kitakyushu,kitakyushu,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/kitakyushu/,1,1,yes
+city,996,Kobe,kobe,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/kobe/,1,1,yes
+city,997,Kyoto,kyoto,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/kyoto/,2,2,yes
+city,998,Matsuyama,matsuyama,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/matsuyama/,1,1,yes
+city,999,Nagoya,nagoya,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/nagoya/,1,1,yes
+city,1000,Nara,nara,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/nara/,1,1,yes
+city,1001,Niigata,niigata,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/niigata/,1,1,yes
+city,1002,Okayama,okayama,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/okayama/,1,1,yes
+city,1003,Osaka,osaka,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/osaka/,2,2,yes
+city,1004,Saitama,saitama,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/saitama/,1,1,yes
+city,1005,Sapporo,sapporo,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/sapporo/,1,1,yes
+city,1006,Sendai,sendai,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/sendai/,1,1,yes
+city,1007,Tokyo,tokyo,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/tokyo/,2,1,yes
+city,1008,Utsunomiya,utsunomiya,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/utsunomiya/,1,1,yes
+city,1009,Yokohama,yokohama,987,Japan,Asia,Eastern Asia,https://traveltourcare.com/japan/yokohama/,1,1,yes
+city,1011,Ajloun,ajloun,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/ajloun/,1,1,yes
+city,1012,Al Husun,al-husun,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/al-husun/,1,1,yes
+city,1013,Al Karak,al-karak,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/al-karak/,1,1,yes
+city,1014,Al Quwaysimah,al-quwaysimah,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/al-quwaysimah/,1,1,yes
+city,1015,Amman,amman,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/amman/,0,0,no
+city,1016,Aqaba,aqaba,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/aqaba/,1,1,yes
+city,1017,Ar Ramtha,ar-ramtha,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/ar-ramtha/,1,1,yes
+city,1018,As Salt,as-salt,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/as-salt/,0,0,no
+city,15337,As-Salt,as-salt-jordan,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/as-salt-jordan/,1,1,yes
+city,1019,At Tafilah,at-tafilah,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/at-tafilah/,1,1,yes
+city,1020,Irbid,irbid,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/irbid/,1,1,yes
+city,1021,Maan,maan,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/maan/,1,1,yes
+city,1022,Madaba,madaba,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/madaba/,1,1,yes
+city,1023,Mafraq,mafraq,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/mafraq/,1,1,yes
+city,1024,Russeifa,russeifa,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/russeifa/,1,1,yes
+city,1025,Sahab,sahab,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/sahab/,1,1,yes
+city,1026,Sweileh,sweileh,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/sweileh/,1,1,yes
+city,1027,Zarqa,zarqa,1010,Jordan,Asia,Western Asia,https://traveltourcare.com/jordan/zarqa/,1,1,yes
+city,1029,Aktobe,aktobe,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/aktobe/,1,1,yes
+city,1030,Almaty,almaty,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/almaty/,1,1,yes
+city,1031,Astana,astana,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/astana/,1,1,yes
+city,1032,Atyrau,atyrau,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/atyrau/,1,1,yes
+city,1033,Karaganda,karaganda,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/karaganda/,1,1,yes
+city,1034,Kostanay,kostanay,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/kostanay/,1,1,yes
+city,1035,Kyzylorda,kyzylorda,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/kyzylorda/,1,1,yes
+city,1036,Oskemen,oskemen,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/oskemen/,1,1,yes
+city,1037,Pavlodar,pavlodar,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/pavlodar/,1,1,yes
+city,1038,Semey,semey,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/semey/,1,1,yes
+city,1039,Shymkent,shymkent,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/shymkent/,1,1,yes
+city,1040,Taraz,taraz,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/taraz/,1,1,yes
+city,1041,Turkistan,turkistan,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/turkistan/,1,1,yes
+city,1042,Uralsk,uralsk,1028,Kazakhstan,Asia,Central Asia,https://traveltourcare.com/kazakhstan/uralsk/,1,1,yes
+city,1044,Nairobi,nairobi,1043,Kenya,Africa,Eastern Africa,https://traveltourcare.com/kenya/nairobi/,2,2,yes
+city,1051,Daugavpils,daugavpils,1050,Latvia,Europe,Northern Europe,https://traveltourcare.com/latvia/daugavpils/,1,1,yes
+city,1052,Jelgava,jelgava,1050,Latvia,Europe,Northern Europe,https://traveltourcare.com/latvia/jelgava/,1,1,yes
+city,1053,Jurmala,jurmala,1050,Latvia,Europe,Northern Europe,https://traveltourcare.com/latvia/jurmala/,1,1,yes
+city,1054,Kuldiga,kuldiga,1050,Latvia,Europe,Northern Europe,https://traveltourcare.com/latvia/kuldiga/,1,1,yes
+city,1055,Liepaja,liepaja,1050,Latvia,Europe,Northern Europe,https://traveltourcare.com/latvia/liepaja/,1,1,yes
+city,1056,Riga,riga,1050,Latvia,Europe,Northern Europe,https://traveltourcare.com/latvia/riga/,1,1,yes
+city,1057,Valmiera,valmiera,1050,Latvia,Europe,Northern Europe,https://traveltourcare.com/latvia/valmiera/,0,0,no
+city,1058,Ventspils,ventspils,1050,Latvia,Europe,Northern Europe,https://traveltourcare.com/latvia/ventspils/,1,1,yes
+city,1065,Jonava,jonava,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/jonava/,1,1,yes
+city,1066,Kaunas,kaunas,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/kaunas/,2,2,yes
+city,1067,Kedainiai,kedainiai,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/kedainiai/,1,1,yes
+city,1068,Klaipeda,klaipeda,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/klaipeda/,1,1,yes
+city,1069,Kretinga,kretinga,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/kretinga/,1,1,yes
+city,1070,Panevezys,panevezys,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/panevezys/,1,1,yes
+city,1071,Siauliai,siauliai,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/siauliai/,1,1,yes
+city,1072,Silute,silute,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/silute/,1,1,yes
+city,1073,Utena,utena,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/utena/,1,1,yes
+city,1074,Vilnius,vilnius,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/vilnius/,1,1,yes
+city,1075,Visaginas,visaginas,1064,Lithuania,Europe,Northern Europe,https://traveltourcare.com/lithuania/visaginas/,1,1,yes
+city,1077,Attert,attert,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/attert/,1,1,yes
+city,1078,Diekirch,diekirch,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/diekirch/,1,1,yes
+city,1079,Differdange,differdange,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/differdange/,1,1,yes
+city,1080,Echternach,echternach,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/echternach/,1,1,yes
+city,1081,Esch Sur Alzette,esch-sur-alzette,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/esch-sur-alzette/,0,0,no
+city,15330,Esch-sur-Alzette,esch-sur-alzette-luxembourg,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/esch-sur-alzette-luxembourg/,1,1,yes
+city,1082,Ettelbruck,ettelbruck,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/ettelbruck/,1,1,yes
+city,1083,Grevenmacher,grevenmacher,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/grevenmacher/,1,1,yes
+city,1084,Luxembourg City,luxembourg-city,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/luxembourg-city/,1,1,yes
+city,1085,Remich,remich,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/remich/,1,1,yes
+city,1086,Rumelange,rumelange,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/rumelange/,1,1,yes
+city,1087,Vianden,vianden,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/vianden/,1,1,yes
+city,1088,Wiltz,wiltz,1076,Luxembourg,Europe,Western Europe,https://traveltourcare.com/luxembourg/wiltz/,1,1,yes
+city,1092,Alor Setar,alor-setar,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/alor-setar/,1,1,yes
+city,1093,Ampang Jaya,ampang-jaya,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/ampang-jaya/,1,1,yes
+city,1094,Bahagian Miri,bahagian-miri,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/bahagian-miri/,2,2,yes
+city,1095,Batu Pahat,batu-pahat,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/batu-pahat/,1,1,yes
+city,1096,Ipoh,ipoh,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/ipoh/,1,1,yes
+city,1097,Johor Bahru,johor-bahru,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/johor-bahru/,1,1,yes
+city,1098,Kajang,kajang,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kajang/,1,1,yes
+city,1099,Klang,klang,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/klang/,1,1,yes
+city,1100,Kluang,kluang,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kluang/,1,1,yes
+city,1101,Kota Bharu,kota-bharu,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kota-bharu/,1,1,yes
+city,1102,Kota Kinabalu,kota-kinabalu,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kota-kinabalu/,1,1,yes
+city,1103,Kuala Lumpur,kuala-lumpur,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kuala-lumpur/,1,1,yes
+city,1104,Kuala Terengganu,kuala-terengganu,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kuala-terengganu/,1,1,yes
+city,1105,Kuantan,kuantan,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kuantan/,1,1,yes
+city,1106,Kuching,kuching,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kuching/,1,1,yes
+city,1107,Kulim District,kulim-district,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/kulim-district/,1,1,yes
+city,1108,Malacca,malacca,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/malacca/,1,1,yes
+city,1109,Miri,miri,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/miri/,0,0,no
+city,1110,Muar,muar,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/muar/,1,1,yes
+city,1111,Petaling Jaya,petaling-jaya,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/petaling-jaya/,1,1,yes
+city,1112,Putrajaya,putrajaya,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/putrajaya/,1,1,yes
+city,1113,Sandakan,sandakan,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/sandakan/,1,1,yes
+city,1114,Selangor,selangor,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/selangor/,1,1,yes
+city,1115,Selayang,selayang,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/selayang/,1,1,yes
+city,1116,Sepang,sepang,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/sepang/,1,1,yes
+city,1117,Seremban,seremban,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/seremban/,1,1,yes
+city,1118,Shah Alam,shah-alam,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/shah-alam/,1,1,yes
+city,1119,Sungai Petani,sungai-petani,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/sungai-petani/,1,1,yes
+city,1120,Taiping,taiping,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/taiping/,1,1,yes
+city,1121,Tawau,tawau,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/tawau/,1,1,yes
+city,1122,Teluk Intan,teluk-intan,1091,Malaysia,Asia,South-Eastern Asia,https://traveltourcare.com/malaysia/teluk-intan/,1,1,yes
+city,1129,Acapulco,acapulco,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/acapulco/,1,1,yes
+city,1130,Aguascalientes,aguascalientes,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/aguascalientes/,1,1,yes
+city,1131,Cancun,cancun,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/cancun/,1,1,yes
+city,1132,Chimalhuacan,chimalhuacan,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/chimalhuacan/,1,1,yes
+city,1133,Ciudad Juarez,ciudad-juarez,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/ciudad-juarez/,1,1,yes
+city,1134,Ciudad Nezahualcoyotl,ciudad-nezahualcoyotl,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/ciudad-nezahualcoyotl/,1,1,yes
+city,1135,Culiacan,culiacan,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/culiacan/,2,2,yes
+city,1136,Durango,durango,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/durango/,1,1,yes
+city,1137,Ecatepec De Morelos,ecatepec-de-morelos,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/ecatepec-de-morelos/,1,1,yes
+city,1138,Guadalajara,guadalajara,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/guadalajara/,2,2,yes
+city,1139,Hermosillo,hermosillo,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/hermosillo/,1,1,yes
+city,1140,Leon,leon,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/leon/,1,1,yes
+city,1141,Mazatlan,mazatlan,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/mazatlan/,1,1,yes
+city,1142,Merida,merida,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/merida/,1,1,yes
+city,1143,Mexicali,mexicali,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/mexicali/,1,1,yes
+city,1144,Mexico City,mexico-city,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/mexico-city/,2,2,yes
+city,1145,Monterey,monterey,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/monterey/,1,1,yes
+city,1146,Monterrey,monterrey,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/monterrey/,1,1,yes
+city,1147,Morelia,morelia,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/morelia/,1,1,yes
+city,1148,Pachuca,pachuca,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/pachuca/,1,1,yes
+city,1149,Puebla,puebla,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/puebla/,1,1,yes
+city,1150,Reynosa,reynosa,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/reynosa/,1,1,yes
+city,1151,Saltillo,saltillo,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/saltillo/,1,1,yes
+city,1152,San Luis Potosi,san-luis-potosi,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/san-luis-potosi/,1,1,yes
+city,1153,Tijuana,tijuana,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/tijuana/,1,1,yes
+city,1154,Zapopan,zapopan,1128,Mexico,North America,Central America,https://traveltourcare.com/mexico/zapopan/,1,1,yes
+city,1156,Balti,balti,1155,Moldova,Europe,Eastern Europe,https://traveltourcare.com/moldova/balti/,1,1,yes
+city,1157,Chisinau,chisinau,1155,Moldova,Europe,Eastern Europe,https://traveltourcare.com/moldova/chisinau/,1,1,yes
+city,1158,Comrat,comrat,1155,Moldova,Europe,Eastern Europe,https://traveltourcare.com/moldova/comrat/,1,1,yes
+city,1159,Dubasari,dubasari,1155,Moldova,Europe,Eastern Europe,https://traveltourcare.com/moldova/dubasari/,1,1,yes
+city,1160,Tiraspol,tiraspol,1155,Moldova,Europe,Eastern Europe,https://traveltourcare.com/moldova/tiraspol/,1,1,yes
+city,1162,Budva,budva,1161,Montenegro,Europe,Southern Europe,https://traveltourcare.com/montenegro/budva/,1,1,yes
+city,1163,Cetinje,cetinje,1161,Montenegro,Europe,Southern Europe,https://traveltourcare.com/montenegro/cetinje/,1,1,yes
+city,1164,Herceg Novi,herceg-novi,1161,Montenegro,Europe,Southern Europe,https://traveltourcare.com/montenegro/herceg-novi/,1,1,yes
+city,1165,Niksic,niksic,1161,Montenegro,Europe,Southern Europe,https://traveltourcare.com/montenegro/niksic/,1,1,yes
+city,1166,Pljevlja,pljevlja,1161,Montenegro,Europe,Southern Europe,https://traveltourcare.com/montenegro/pljevlja/,1,1,yes
+city,1167,Podgorica,podgorica,1161,Montenegro,Europe,Southern Europe,https://traveltourcare.com/montenegro/podgorica/,1,1,yes
+city,1168,Ulcinj,ulcinj,1161,Montenegro,Europe,Southern Europe,https://traveltourcare.com/montenegro/ulcinj/,1,1,yes
+city,1170,Agadir,agadir,1169,Morocco,Africa,Northern Africa,https://traveltourcare.com/morocco/agadir/,1,1,yes
+city,1171,Casablanca,casablanca,1169,Morocco,Africa,Northern Africa,https://traveltourcare.com/morocco/casablanca/,1,1,yes
+city,1172,Fes,fes,1169,Morocco,Africa,Northern Africa,https://traveltourcare.com/morocco/fes/,1,1,yes
+city,1173,Marrakesh,marrakesh,1169,Morocco,Africa,Northern Africa,https://traveltourcare.com/morocco/marrakesh/,1,1,yes
+city,1174,Rabat,rabat,1169,Morocco,Africa,Northern Africa,https://traveltourcare.com/morocco/rabat/,1,1,yes
+city,1175,Tangier,tangier,1169,Morocco,Africa,Northern Africa,https://traveltourcare.com/morocco/tangier/,1,1,yes
+city,1177,Beira,beira,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/beira/,1,1,yes
+city,1178,Chimoio,chimoio,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/chimoio/,1,1,yes
+city,1179,Lichinga,lichinga,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/lichinga/,1,1,yes
+city,1180,Maputo,maputo,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/maputo/,1,1,yes
+city,1181,Nampula,nampula,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/nampula/,1,1,yes
+city,15294,Pemba,pemba,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/pemba/,1,1,yes
+city,1182,Pemba Mozambique,pemba-mozambique,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/pemba-mozambique/,0,0,no
+city,15295,Quelimane,quelimane,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/quelimane/,1,1,yes
+city,1183,Quelimane Mozambique,quelimane-mozambique,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/quelimane-mozambique/,0,0,no
+city,1184,Tete,tete,1176,Mozambique,Africa,Eastern Africa,https://traveltourcare.com/mozambique/tete/,1,1,yes
+city,1186,Rundu,rundu,1185,Namibia,Africa,Southern Africa,https://traveltourcare.com/namibia/rundu/,0,0,no
+city,15296,Swakopmund,swakopmund,1185,Namibia,Africa,Southern Africa,https://traveltourcare.com/namibia/swakopmund/,1,1,yes
+city,1187,Swakopmund Namibia,swakopmund-namibia,1185,Namibia,Africa,Southern Africa,https://traveltourcare.com/namibia/swakopmund-namibia/,0,0,no
+city,1188,Walvis Bay,walvis-bay,1185,Namibia,Africa,Southern Africa,https://traveltourcare.com/namibia/walvis-bay/,1,1,yes
+city,1189,Windhoek,windhoek,1185,Namibia,Africa,Southern Africa,https://traveltourcare.com/namibia/windhoek/,1,1,yes
+city,1191,Biratnagar,biratnagar,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/biratnagar/,1,1,yes
+city,1192,Birgunj,birgunj,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/birgunj/,1,1,yes
+city,15286,Dharan,dharan,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/dharan/,1,1,yes
+city,1193,Dharan Nepal,dharan-nepal,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/dharan-nepal/,0,0,no
+city,1194,Janakpur,janakpur,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/janakpur/,0,0,no
+city,15287,Kathmandu,kathmandu,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/kathmandu/,1,1,yes
+city,1195,Kathmandu Nepal,kathmandu-nepal,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/kathmandu-nepal/,0,0,no
+city,1196,Lalitpur,lalitpur,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/lalitpur/,1,1,yes
+city,1197,Llam,llam,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/llam/,1,1,yes
+city,1198,Nepalgunj,nepalgunj,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/nepalgunj/,1,1,yes
+city,1199,Pokhara,pokhara,1190,Nepal,Asia,Southern Asia,https://traveltourcare.com/nepal/pokhara/,1,1,yes
+city,1201,Alkmaar,alkmaar,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/alkmaar/,1,1,yes
+city,1202,Almere,almere,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/almere/,1,1,yes
+city,1203,Amersfoort,amersfoort,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/amersfoort/,1,1,yes
+city,1204,Amsterdam,amsterdam,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/amsterdam/,1,1,yes
+city,1205,Apeldoorn,apeldoorn,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/apeldoorn/,1,1,yes
+city,1206,Arnhem,arnhem,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/arnhem/,1,1,yes
+city,1207,Breda,breda,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/breda/,1,1,yes
+city,1208,Delft,delft,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/delft/,1,1,yes
+city,1209,Deventer,deventer,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/deventer/,1,1,yes
+city,1210,Dordrecht,dordrecht,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/dordrecht/,1,1,yes
+city,1211,Eindhoven,eindhoven,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/eindhoven/,1,1,yes
+city,1212,Enschede,enschede,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/enschede/,1,1,yes
+city,1213,Groningen,groningen,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/groningen/,1,1,yes
+city,1214,Haarlem,haarlem,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/haarlem/,1,1,yes
+city,1215,Leeuwarden,leeuwarden,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/leeuwarden/,1,1,yes
+city,1216,Leiden,leiden,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/leiden/,1,1,yes
+city,1217,Maastricht,maastricht,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/maastricht/,1,1,yes
+city,1218,Nijmegen,nijmegen,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/nijmegen/,1,1,yes
+city,1219,Rotterdam,rotterdam,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/rotterdam/,1,1,yes
+city,1220,The Hague,the-hague,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/the-hague/,1,1,yes
+city,1221,Tilburg,tilburg,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/tilburg/,1,1,yes
+city,1222,Utrecht,utrecht,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/utrecht/,1,1,yes
+city,1223,Zaanstad,zaanstad,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/zaanstad/,1,1,yes
+city,1224,Zoetermeer,zoetermeer,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/zoetermeer/,1,1,yes
+city,1225,Zwolle,zwolle,1200,Netherlands,Europe,Western Europe,https://traveltourcare.com/netherlands/zwolle/,1,1,yes
+city,1227,Auckland,auckland,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/auckland/,1,1,yes
+city,1228,Christchurch,christchurch,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/christchurch/,0,0,no
+city,1229,Dunedin,dunedin,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/dunedin/,1,1,yes
+city,1230,Hamilton,hamilton,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/hamilton/,1,1,yes
+city,1231,Queenstown,queenstown,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/queenstown/,0,0,no
+city,1232,Rotorua,rotorua,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/rotorua/,1,1,yes
+city,15283,Tauranga,tauranga,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/tauranga/,1,1,yes
+city,1233,Tauranga New Zealand,tauranga-new-zealand,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/tauranga-new-zealand/,0,0,no
+city,1234,Wellington New Zealand,wellington-new-zealand,1226,New Zealand,Oceania,Australia and New Zealand,https://traveltourcare.com/new-zealand/wellington-new-zealand/,1,1,yes
+city,1238,Baerum,baerum,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/baerum/,1,1,yes
+city,1239,Bergen,bergen,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/bergen/,1,1,yes
+city,1240,Drammen,drammen,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/drammen/,1,1,yes
+city,1241,Fredrikstad,fredrikstad,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/fredrikstad/,1,1,yes
+city,1242,Kristiansand,kristiansand,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/kristiansand/,1,1,yes
+city,1243,Oslo,oslo,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/oslo/,2,2,yes
+city,1244,Sandnes,sandnes,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/sandnes/,1,1,yes
+city,1245,Stavanger,stavanger,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/stavanger/,1,1,yes
+city,1246,Tromso,tromso,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/tromso/,1,1,yes
+city,1247,Trondheim,trondheim,1237,Norway,Europe,Northern Europe,https://traveltourcare.com/norway/trondheim/,1,1,yes
+city,1251,Arraijan District,arraijan-district,1250,Panama,North America,Central America,https://traveltourcare.com/panama/arraijan-district/,2,2,yes
+city,1252,Colon,colon,1250,Panama,North America,Central America,https://traveltourcare.com/panama/colon/,2,2,yes
+city,1253,David,david,1250,Panama,North America,Central America,https://traveltourcare.com/panama/david/,1,1,yes
+city,1254,Panama City,panama-city,1250,Panama,North America,Central America,https://traveltourcare.com/panama/panama-city/,1,1,yes
+city,1257,Asuncion,asuncion,1256,Paraguay,South America,Southern Cone,https://traveltourcare.com/paraguay/asuncion/,1,1,yes
+city,1258,Capiata,capiata,1256,Paraguay,South America,Southern Cone,https://traveltourcare.com/paraguay/capiata/,1,1,yes
+city,1259,Ciudad Del Este,ciudad-del-este,1256,Paraguay,South America,Southern Cone,https://traveltourcare.com/paraguay/ciudad-del-este/,1,1,yes
+city,1260,Encarnacion,encarnacion,1256,Paraguay,South America,Southern Cone,https://traveltourcare.com/paraguay/encarnacion/,1,1,yes
+city,1261,Lambare,lambare,1256,Paraguay,South America,Southern Cone,https://traveltourcare.com/paraguay/lambare/,1,1,yes
+city,1262,Luque,luque,1256,Paraguay,South America,Southern Cone,https://traveltourcare.com/paraguay/luque/,1,1,yes
+city,1263,Nemby,nemby,1256,Paraguay,South America,Southern Cone,https://traveltourcare.com/paraguay/nemby/,1,1,yes
+city,1264,San Lorenzo,san-lorenzo,1256,Paraguay,South America,Southern Cone,https://traveltourcare.com/paraguay/san-lorenzo/,1,1,yes
+city,1266,Arequipa,arequipa,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/arequipa/,1,1,yes
+city,1267,Ayacucho,ayacucho,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/ayacucho/,1,1,yes
+city,1268,Cajamarca,cajamarca,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/cajamarca/,1,1,yes
+city,1269,Callao,callao,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/callao/,1,1,yes
+city,1270,Chiclayo,chiclayo,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/chiclayo/,1,1,yes
+city,1271,Cusco,cusco,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/cusco/,1,1,yes
+city,1272,Ica,ica,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/ica/,1,1,yes
+city,1273,Lima,lima,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/lima/,1,1,yes
+city,1274,Piura,piura,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/piura/,1,1,yes
+city,1275,Pucallpa,pucallpa,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/pucallpa/,1,1,yes
+city,1276,Puno,puno,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/puno/,1,1,yes
+city,1277,Tacna,tacna,1265,Peru,South America,Andean Region,https://traveltourcare.com/peru/tacna/,1,1,yes
+city,1280,Bialystok,bialystok,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/bialystok/,1,1,yes
+city,1281,Bydgoszcz,bydgoszcz,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/bydgoszcz/,1,1,yes
+city,1282,Gdansk,gdansk,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/gdansk/,1,1,yes
+city,1283,Gdynia,gdynia,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/gdynia/,1,1,yes
+city,1284,Katowice,katowice,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/katowice/,1,1,yes
+city,1285,Krakow,krakow,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/krakow/,1,1,yes
+city,1286,Lodz,lodz,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/lodz/,1,1,yes
+city,1287,Lublin,lublin,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/lublin/,1,1,yes
+city,1288,Poznan,poznan,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/poznan/,1,1,yes
+city,1289,Szczecin,szczecin,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/szczecin/,1,1,yes
+city,1290,Warsaw,warsaw,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/warsaw/,1,1,yes
+city,1291,Wroclaw,wroclaw,1279,Poland,Europe,Eastern Europe,https://traveltourcare.com/poland/wroclaw/,1,1,yes
+city,1293,Aveiro,aveiro,1292,Portugal,Europe,Southern Europe,https://traveltourcare.com/portugal/aveiro/,1,1,yes
+city,1294,Braga,braga,1292,Portugal,Europe,Southern Europe,https://traveltourcare.com/portugal/braga/,1,1,yes
+city,1295,Coimbra,coimbra,1292,Portugal,Europe,Southern Europe,https://traveltourcare.com/portugal/coimbra/,1,1,yes
+city,1296,Evora,evora,1292,Portugal,Europe,Southern Europe,https://traveltourcare.com/portugal/evora/,1,1,yes
+city,1297,Guimaraes,guimaraes,1292,Portugal,Europe,Southern Europe,https://traveltourcare.com/portugal/guimaraes/,1,1,yes
+city,1298,Lisbon,lisbon,1292,Portugal,Europe,Southern Europe,https://traveltourcare.com/portugal/lisbon/,1,1,yes
+city,1299,Porto,porto,1292,Portugal,Europe,Southern Europe,https://traveltourcare.com/portugal/porto/,1,1,yes
+city,1302,Arad,arad,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/arad/,1,1,yes
+city,1303,Bacau,bacau,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/bacau/,1,1,yes
+city,1304,Braila,braila,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/braila/,1,1,yes
+city,1305,Brasov,brasov,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/brasov/,1,1,yes
+city,1306,Bucharest,bucharest,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/bucharest/,1,1,yes
+city,1307,Cluj,cluj,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/cluj/,1,1,yes
+city,1308,Constanta,constanta,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/constanta/,1,1,yes
+city,1309,Craiova,craiova,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/craiova/,1,1,yes
+city,1310,Galati,galati,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/galati/,1,1,yes
+city,1311,Lasi,lasi,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/lasi/,1,1,yes
+city,1312,Oradea,oradea,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/oradea/,1,1,yes
+city,15301,Ploiești,ploiesti,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/ploiesti/,1,1,yes
+city,1313,Timisoara,timisoara,1301,Romania,Europe,Eastern Europe,https://traveltourcare.com/romania/timisoara/,1,1,yes
+city,1315,Chelyabinsk,chelyabinsk,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/chelyabinsk/,1,1,yes
+city,1316,Izhevsk,izhevsk,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/izhevsk/,1,1,yes
+city,1317,Kazan,kazan,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/kazan/,1,1,yes
+city,1318,Kemerovo,kemerovo,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/kemerovo/,1,1,yes
+city,1319,Krasnodar,krasnodar,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/krasnodar/,1,1,yes
+city,1320,Krasnoyarsk,krasnoyarsk,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/krasnoyarsk/,1,1,yes
+city,1321,Kursk,kursk,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/kursk/,1,1,yes
+city,1322,Makhachkala,makhachkala,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/makhachkala/,1,1,yes
+city,1323,Moscow,moscow,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/moscow/,1,1,yes
+city,1324,Murmansk,murmansk,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/murmansk/,1,1,yes
+city,1325,Nizhny Novgorod,nizhny-novgorod,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/nizhny-novgorod/,1,1,yes
+city,1326,Novosibirsk,novosibirsk,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/novosibirsk/,1,1,yes
+city,1327,Rostov,rostov,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/rostov/,1,1,yes
+city,1328,Saint Petersburg,saint-petersburg,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/saint-petersburg/,1,1,yes
+city,1329,Samara,samara,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/samara/,1,1,yes
+city,1330,Tomsk,tomsk,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/tomsk/,1,1,yes
+city,1331,Tyumen,tyumen,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/tyumen/,1,1,yes
+city,1332,Ufa,ufa,1314,Russia,Europe,Eastern Europe,https://traveltourcare.com/russia/ufa/,1,1,yes
+city,1334,Butare,butare,1333,Rwanda,Africa,Eastern Africa,https://traveltourcare.com/rwanda/butare/,1,1,yes
+city,1335,Gisenyi,gisenyi,1333,Rwanda,Africa,Eastern Africa,https://traveltourcare.com/rwanda/gisenyi/,1,1,yes
+city,1336,Kigali,kigali,1333,Rwanda,Africa,Eastern Africa,https://traveltourcare.com/rwanda/kigali/,1,1,yes
+city,1337,Muhanga,muhanga,1333,Rwanda,Africa,Eastern Africa,https://traveltourcare.com/rwanda/muhanga/,1,1,yes
+city,1338,Musanze,musanze,1333,Rwanda,Africa,Eastern Africa,https://traveltourcare.com/rwanda/musanze/,1,1,yes
+city,1339,Nyagatare,nyagatare,1333,Rwanda,Africa,Eastern Africa,https://traveltourcare.com/rwanda/nyagatare/,1,1,yes
+city,1340,Ruhengeri,ruhengeri,1333,Rwanda,Africa,Eastern Africa,https://traveltourcare.com/rwanda/ruhengeri/,1,1,yes
+city,1341,Rwamagana,rwamagana,1333,Rwanda,Africa,Eastern Africa,https://traveltourcare.com/rwanda/rwamagana/,1,1,yes
+city,1347,Abha,abha,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/abha/,1,1,yes
+city,1348,Al Ahsa,al-ahsa,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-ahsa/,1,1,yes
+city,1349,Al Bahah,al-bahah,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-bahah/,1,1,yes
+city,1350,Al Duwadimi,al-duwadimi,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-duwadimi/,1,1,yes
+city,1351,Al Hofuf,al-hofuf,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-hofuf/,1,1,yes
+city,1352,Al Jubail,al-jubail,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-jubail/,1,1,yes
+city,1353,Al Khobar,al-khobar,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-khobar/,1,1,yes
+city,1354,Al Namas,al-namas,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-namas/,1,1,yes
+city,1355,Al Qatif,al-qatif,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-qatif/,1,1,yes
+city,1356,Al Qurayyat,al-qurayyat,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-qurayyat/,0,0,no
+city,1357,Al Ula,al-ula,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-ula/,1,1,yes
+city,1358,Al Wajh,al-wajh,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-wajh/,1,1,yes
+city,15345,Al-Ula,al-ula-saudi-arabia,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/al-ula-saudi-arabia/,1,1,yes
+city,1359,Arar,arar,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/arar/,0,0,no
+city,1360,Az Zulfi,az-zulfi,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/az-zulfi/,1,1,yes
+city,1361,Badr,badr,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/badr/,1,1,yes
+city,1362,Bariq,bariq,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/bariq/,1,1,yes
+city,1363,Bisha,bisha,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/bisha/,2,2,yes
+city,1364,Buraydah,buraydah,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/buraydah/,1,1,yes
+city,1365,Dammam,dammam,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/dammam/,1,1,yes
+city,1366,Dhahran,dhahran,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/dhahran/,1,1,yes
+city,1367,Duba,duba,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/duba/,1,1,yes
+city,1368,Hafar Al Batin,hafar-al-batin,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/hafar-al-batin/,1,1,yes
+city,1369,Hail,hail,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/hail/,1,1,yes
+city,1370,Jazan,jazan,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/jazan/,1,1,yes
+city,1371,Jeddah,jeddah,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/jeddah/,1,1,yes
+city,1372,Khafji,khafji,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/khafji/,1,1,yes
+city,1373,Khamis Mushait,khamis-mushait,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/khamis-mushait/,1,1,yes
+city,1374,Madinah,madinah,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/madinah/,1,1,yes
+city,1375,Makkah,makkah,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/makkah/,1,1,yes
+city,1376,Najran,najran,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/najran/,1,1,yes
+city,1377,Rabigh,rabigh,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/rabigh/,1,1,yes
+city,1378,Ras Tanura,ras-tanura,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/ras-tanura/,1,1,yes
+city,1379,Riyadh,riyadh,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/riyadh/,1,1,yes
+city,1380,Safwa,safwa,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/safwa/,1,1,yes
+city,1381,Sakaka,sakaka,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/sakaka/,1,1,yes
+city,1382,Shahrar,shahrar,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/shahrar/,1,1,yes
+city,1383,Tabuk,tabuk,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/tabuk/,1,1,yes
+city,1384,Taif,taif,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/taif/,1,1,yes
+city,1385,Turaif,turaif,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/turaif/,1,1,yes
+city,1386,Unaizah,unaizah,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/unaizah/,1,1,yes
+city,1387,Yanbu,yanbu,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/yanbu/,1,1,yes
+city,1388,Zada,zada,1346,Saudi Arabia,Asia,Western Asia,https://traveltourcare.com/saudi-arabia/zada/,1,1,yes
+city,1391,Belgrade,belgrade,1390,Serbia,Europe,Southern Europe,https://traveltourcare.com/serbia/belgrade/,1,1,yes
+city,1392,Kraljevo,kraljevo,1390,Serbia,Europe,Southern Europe,https://traveltourcare.com/serbia/kraljevo/,1,1,yes
+city,1393,Nis,nis,1390,Serbia,Europe,Southern Europe,https://traveltourcare.com/serbia/nis/,1,1,yes
+city,1394,Zrenjanin,zrenjanin,1390,Serbia,Europe,Southern Europe,https://traveltourcare.com/serbia/zrenjanin/,1,1,yes
+city,1398,Bedok New Town,bedok-new-town,1397,Singapore,Asia,South-Eastern Asia,https://traveltourcare.com/singapore/bedok-new-town/,1,1,yes
+city,1399,Jurong Town,jurong-town,1397,Singapore,Asia,South-Eastern Asia,https://traveltourcare.com/singapore/jurong-town/,1,1,yes
+city,1400,Ulu Bedok,ulu-bedok,1397,Singapore,Asia,South-Eastern Asia,https://traveltourcare.com/singapore/ulu-bedok/,1,1,yes
+city,1402,Banska Bystrica,banska-bystrica,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/banska-bystrica/,1,1,yes
+city,1403,Banska Stiavnica,banska-stiavnica,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/banska-stiavnica/,1,1,yes
+city,1404,Bratislava,bratislava,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/bratislava/,2,2,yes
+city,1405,Hlohovec,hlohovec,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/hlohovec/,1,1,yes
+city,1406,Kosice,kosice,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/kosice/,2,2,yes
+city,1407,Martin,martin,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/martin/,1,1,yes
+city,1408,Nitra,nitra,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/nitra/,2,2,yes
+city,1409,Poprad,poprad,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/poprad/,2,2,yes
+city,1410,Presov,presov,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/presov/,1,1,yes
+city,1411,Ruzomberok,ruzomberok,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/ruzomberok/,1,1,yes
+city,1412,Trencin,trencin,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/trencin/,2,2,yes
+city,1413,Trnava,trnava,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/trnava/,2,2,yes
+city,1414,Zilina,zilina,1401,Slovakia,Europe,Eastern Europe,https://traveltourcare.com/slovakia/zilina/,1,1,yes
+city,1416,Celje,celje,1415,Slovenia,Europe,Southern Europe,https://traveltourcare.com/slovenia/celje/,1,1,yes
+city,1417,Koper,koper,1415,Slovenia,Europe,Southern Europe,https://traveltourcare.com/slovenia/koper/,1,1,yes
+city,1418,Ljubljana,ljubljana,1415,Slovenia,Europe,Southern Europe,https://traveltourcare.com/slovenia/ljubljana/,1,1,yes
+city,1419,Maribor,maribor,1415,Slovenia,Europe,Southern Europe,https://traveltourcare.com/slovenia/maribor/,1,1,yes
+city,1420,Velenje,velenje,1415,Slovenia,Europe,Southern Europe,https://traveltourcare.com/slovenia/velenje/,1,1,yes
+city,1424,Bloemfontein,bloemfontein,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/bloemfontein/,1,1,yes
+city,1425,Cape Town,cape-town,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/cape-town/,1,1,yes
+city,1426,Durban,durban,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/durban/,1,1,yes
+city,1427,East London,east-london,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/east-london/,1,1,yes
+city,1428,Gqeberha,gqeberha,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/gqeberha/,1,1,yes
+city,1429,Johannesburg,johannesburg,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/johannesburg/,1,1,yes
+city,1430,Pietermaritzburg,pietermaritzburg,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/pietermaritzburg/,1,1,yes
+city,1431,Polokwane,polokwane,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/polokwane/,1,1,yes
+city,1432,Pretoria,pretoria,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/pretoria/,1,1,yes
+city,15284,Queenstown,queenstown-south-africa,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/queenstown-south-africa/,1,1,yes
+city,1433,Rustenburg,rustenburg,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/rustenburg/,1,1,yes
+city,1434,Soshanguve,soshanguve,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/soshanguve/,1,1,yes
+city,1435,Soweto,soweto,1423,South Africa,Africa,Southern Africa,https://traveltourcare.com/south-africa/soweto/,1,1,yes
+city,1439,A Coruna,a-coruna,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/a-coruna/,0,0,no
+city,1440,Alicante,alicante,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/alicante/,1,1,yes
+city,1441,Barcelona,barcelona,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/barcelona/,2,2,yes
+city,1442,Bilbao,bilbao,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/bilbao/,2,2,yes
+city,1443,Elche,elche,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/elche/,1,1,yes
+city,1444,Gijon,gijon,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/gijon/,1,1,yes
+city,1445,Granada,granada,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/granada/,1,1,yes
+city,1446,Las Palmas,las-palmas,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/las-palmas/,2,2,yes
+city,1447,Lhospitalet De Llobregat,lhospitalet-de-llobregat,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/lhospitalet-de-llobregat/,0,0,no
+city,1448,Madrid,madrid,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/madrid/,2,2,yes
+city,1449,Malaga,malaga,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/malaga/,2,2,yes
+city,1450,Murcia,murcia,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/murcia/,2,2,yes
+city,1451,Open Murcia,open-murcia,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/open-murcia/,0,0,no
+city,1452,Palma,palma,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/palma/,2,2,yes
+city,1453,Seville,seville,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/seville/,2,2,yes
+city,15343,Trinidad and Tobago,trinidad-and-tobago,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/trinidad-and-tobago/,1,1,yes
+city,1454,Valencia,valencia,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/valencia/,2,2,yes
+city,1455,Valladolid,valladolid,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/valladolid/,1,1,yes
+city,1456,Vigo,vigo,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/vigo/,1,1,yes
+city,1457,Vitoria Gasteiz,vitoria-gasteiz,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/vitoria-gasteiz/,1,1,yes
+city,1458,Zaragoza,zaragoza,1438,Spain,Europe,Southern Europe,https://traveltourcare.com/spain/zaragoza/,2,2,yes
+city,15289,Colombo,colombo,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/colombo/,1,1,yes
+city,1460,Colombo Sri Lanka,colombo-sri-lanka,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/colombo-sri-lanka/,0,0,no
+city,1461,Galle,galle,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/galle/,0,0,no
+city,1462,Gampaha,gampaha,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/gampaha/,1,1,yes
+city,15288,Jaffna,jaffna,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/jaffna/,1,1,yes
+city,1463,Jaffna Sri Lanka,jaffna-sri-lanka,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/jaffna-sri-lanka/,0,0,no
+city,1464,Kalmunai,kalmunai,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/kalmunai/,0,1,no
+city,1465,Kandy,kandy,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/kandy/,1,1,yes
+city,1466,Ratnapura,ratnapura,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/ratnapura/,2,1,yes
+city,1467,Trincomalee,trincomalee,1459,Sri Lanka,Asia,Southern Asia,https://traveltourcare.com/sri-lanka/trincomalee/,1,1,yes
+city,1471,Gothenburg,gothenburg,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/gothenburg/,1,1,yes
+city,1472,Halmstad,halmstad,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/halmstad/,1,1,yes
+city,1473,Helsingborg,helsingborg,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/helsingborg/,1,1,yes
+city,1474,Jonkoping,jonkoping,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/jonkoping/,1,1,yes
+city,1475,Kalmar,kalmar,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/kalmar/,1,1,yes
+city,1476,Karlskrona,karlskrona,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/karlskrona/,1,1,yes
+city,1477,Lund,lund,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/lund/,1,1,yes
+city,1478,Malmo,malmo,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/malmo/,1,1,yes
+city,1479,Orebro,orebro,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/orebro/,1,1,yes
+city,1480,Ostermalm,ostermalm,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/ostermalm/,1,1,yes
+city,1481,Stockholm,stockholm,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/stockholm/,1,1,yes
+city,1482,Uppsala,uppsala,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/uppsala/,1,1,yes
+city,1483,Vasteras,vasteras,1470,Sweden,Europe,Northern Europe,https://traveltourcare.com/sweden/vasteras/,1,1,yes
+city,1485,Aarau,aarau,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/aarau/,1,1,yes
+city,1486,Basel,basel,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/basel/,2,2,yes
+city,1487,Bellinzona,bellinzona,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/bellinzona/,1,1,yes
+city,1488,Biel Bienne,biel-bienne,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/biel-bienne/,0,0,no
+city,15340,Biel/Bienne,biel-bienne-switzerland,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/biel-bienne-switzerland/,1,1,yes
+city,1489,Chur,chur,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/chur/,1,1,yes
+city,1490,Fribourg,fribourg,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/fribourg/,1,1,yes
+city,1491,Geneva,geneva,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/geneva/,2,2,yes
+city,1492,Lausanne,lausanne,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/lausanne/,2,2,yes
+city,1493,Lucerne,lucerne,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/lucerne/,1,1,yes
+city,1494,Lugano,lugano,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/lugano/,2,2,yes
+city,1495,Montreux,montreux,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/montreux/,1,1,yes
+city,1496,Schaffhausen,schaffhausen,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/schaffhausen/,1,1,yes
+city,1497,Sion,sion,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/sion/,1,1,yes
+city,1498,St Gallen,st-gallen,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/st-gallen/,0,0,no
+city,15290,St. Gallen,st-gallen-switzerland,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/st-gallen-switzerland/,3,3,yes
+city,1499,Uster,uster,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/uster/,1,1,yes
+city,1500,Winterthur,winterthur,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/winterthur/,2,2,yes
+city,1501,Zurich,zurich,1484,Switzerland,Europe,Western Europe,https://traveltourcare.com/switzerland/zurich/,2,2,yes
+city,1505,Dar Es Salaam,dar-es-salaam,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/dar-es-salaam/,1,1,yes
+city,1506,Dodoma,dodoma,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/dodoma/,1,1,yes
+city,1507,Mbeya,mbeya,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/mbeya/,1,1,yes
+city,1508,Morogoro Tanzania,morogoro-tanzania,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/morogoro-tanzania/,0,0,no
+city,15293,Mwanza,mwanza,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/mwanza/,1,1,yes
+city,1509,Mwanza Tanzania,mwanza-tanzania,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/mwanza-tanzania/,0,0,no
+city,1510,Tabora,tabora,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/tabora/,1,1,yes
+city,1511,Tanga,tanga,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/tanga/,1,1,yes
+city,1512,Zanzibar,zanzibar,1504,Tanzania,Africa,Eastern Africa,https://traveltourcare.com/tanzania/zanzibar/,1,1,yes
+city,1514,Bangkok,bangkok,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/bangkok/,2,2,yes
+city,1515,Chiang Mai,chiang-mai,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/chiang-mai/,2,2,yes
+city,1516,Hat Yai,hat-yai,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/hat-yai/,2,2,yes
+city,1517,Lampang,lampang,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/lampang/,1,1,yes
+city,1518,Nakhon Ratchasima,nakhon-ratchasima,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/nakhon-ratchasima/,1,1,yes
+city,1519,Pattaya,pattaya,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/pattaya/,1,1,yes
+city,1520,Pattaya City,pattaya-city,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/pattaya-city/,1,1,yes
+city,1521,Phuket,phuket,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/phuket/,1,1,yes
+city,1522,Surat Thani,surat-thani,1513,Thailand,Asia,South-Eastern Asia,https://traveltourcare.com/thailand/surat-thani/,1,1,yes
+city,15285,Trinidad,trinidad-trinidad,1524,Trinidad,North America,Caribbean,https://traveltourcare.com/trinidad/trinidad-trinidad/,1,1,yes
+city,1527,Adana,adana,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/adana/,1,1,yes
+city,1528,Afyonkarahisar,afyonkarahisar,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/afyonkarahisar/,1,1,yes
+city,1529,Aksaray,aksaray,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/aksaray/,1,1,yes
+city,1530,Alanya,alanya,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/alanya/,1,1,yes
+city,1531,Ankara,ankara,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/ankara/,1,1,yes
+city,1532,Antaly,antaly,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/antaly/,0,0,no
+city,1533,Antalya,antalya,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/antalya/,1,1,yes
+city,1534,Bursa,bursa,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/bursa/,1,1,yes
+city,1535,Denizli,denizli,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/denizli/,1,1,yes
+city,1536,Diyarbakir,diyarbakir,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/diyarbakir/,1,1,yes
+city,1537,Edirne,edirne,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/edirne/,1,1,yes
+city,1538,Elazig,elazig,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/elazig/,1,1,yes
+city,1539,Erzurum,erzurum,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/erzurum/,1,1,yes
+city,1540,Eskisehir,eskisehir,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/eskisehir/,1,1,yes
+city,15334,Fethiye,fethiye,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/fethiye/,1,2,yes
+city,1541,Gaziantep,gaziantep,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/gaziantep/,2,2,yes
+city,1542,Giresun,giresun,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/giresun/,1,1,yes
+city,1543,Igdir,igdir,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/igdir/,1,1,yes
+city,1544,Istanbul,istanbul,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/istanbul/,2,2,yes
+city,1545,Izmir,izmir,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/izmir/,1,1,yes
+city,1546,Kayseri,kayseri,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/kayseri/,1,1,yes
+city,1547,Konya,konya,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/konya/,1,1,yes
+city,1548,Malatya,malatya,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/malatya/,1,1,yes
+city,1549,Mersin,mersin,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/mersin/,2,2,yes
+city,1550,Nevsehir,nevsehir,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/nevsehir/,1,1,yes
+city,1551,Rize,rize,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/rize/,1,1,yes
+city,1552,Sanliurfa,sanliurfa,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/sanliurfa/,1,1,yes
+city,1553,Tekirdag,tekirdag,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/tekirdag/,1,1,yes
+city,1554,Trabzon,trabzon,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/trabzon/,2,2,yes
+city,1555,Yalova,yalova,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/yalova/,1,1,yes
+city,1556,Zonguldak,zonguldak,1526,Turkey,Asia,Western Asia,https://traveltourcare.com/turkey/zonguldak/,1,1,yes
+city,1558,Ashgabat,ashgabat,1557,Turkmenistan,Asia,Central Asia,https://traveltourcare.com/turkmenistan/ashgabat/,1,1,yes
+city,1559,Dashoguz,dashoguz,1557,Turkmenistan,Asia,Central Asia,https://traveltourcare.com/turkmenistan/dashoguz/,1,1,yes
+city,1560,Mary,mary,1557,Turkmenistan,Asia,Central Asia,https://traveltourcare.com/turkmenistan/mary/,1,1,yes
+city,1561,Turkmenabat,turkmenabat,1557,Turkmenistan,Asia,Central Asia,https://traveltourcare.com/turkmenistan/turkmenabat/,1,1,yes
+city,1564,Dnipro,dnipro,1563,Ukraine,Europe,Eastern Europe,https://traveltourcare.com/ukraine/dnipro/,1,1,yes
+city,1565,Kharkiv,kharkiv,1563,Ukraine,Europe,Eastern Europe,https://traveltourcare.com/ukraine/kharkiv/,1,1,yes
+city,1566,Kyiv,kyiv,1563,Ukraine,Europe,Eastern Europe,https://traveltourcare.com/ukraine/kyiv/,1,1,yes
+city,1567,Lviv,lviv,1563,Ukraine,Europe,Eastern Europe,https://traveltourcare.com/ukraine/lviv/,1,1,yes
+city,1568,Odesa,odesa,1563,Ukraine,Europe,Eastern Europe,https://traveltourcare.com/ukraine/odesa/,1,1,yes
+city,1569,Zaporizhzhia,zaporizhzhia,1563,Ukraine,Europe,Eastern Europe,https://traveltourcare.com/ukraine/zaporizhzhia/,1,1,yes
+city,1571,Abu Dhabi,abu-dhabi,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/abu-dhabi/,1,1,yes
+city,1572,Ajman,ajman,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/ajman/,1,1,yes
+city,1573,Al Ain,al-ain,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/al-ain/,1,1,yes
+city,1574,Al Dhaid,al-dhaid,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/al-dhaid/,1,1,yes
+city,1575,Dibba Al Hisn,dibba-al-hisn,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/dibba-al-hisn/,0,0,no
+city,15336,Dibba Al-Hisn,dibba-al-hisn-united-arab-emirates,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/dibba-al-hisn-united-arab-emirates/,1,1,yes
+city,1576,Dubai,dubai,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/dubai/,1,1,yes
+city,1577,Fujairah,fujairah,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/fujairah/,1,1,yes
+city,1578,Kalba,kalba,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/kalba/,1,1,yes
+city,1579,Khor Fakkan,khor-fakkan,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/khor-fakkan/,1,1,yes
+city,1580,Ras Al Khaimah,ras-al-khaimah,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/ras-al-khaimah/,1,1,yes
+city,1581,Sharjah,sharjah,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/sharjah/,1,1,yes
+city,1582,Umm Al Quwain,umm-al-quwain,1570,United Arab Emirates,Asia,Western Asia,https://traveltourcare.com/united-arab-emirates/umm-al-quwain/,1,1,yes
+city,1584,Aberdeen,aberdeen,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/aberdeen/,3,3,yes
+city,1585,Aberystwyth,aberystwyth,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/aberystwyth/,1,1,yes
+city,1586,Belfast,belfast,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/belfast/,1,1,yes
+city,1587,Birmingham,birmingham,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/birmingham/,1,1,yes
+city,1588,Bolton,bolton,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/bolton/,1,1,yes
+city,1589,Bournemouth,bournemouth,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/bournemouth/,1,1,yes
+city,1590,Bradford,bradford,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/bradford/,1,1,yes
+city,1591,Brighton,brighton,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/brighton/,1,1,yes
+city,1592,Bristol,bristol,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/bristol/,1,1,yes
+city,1593,Cardiff,cardiff,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/cardiff/,2,2,yes
+city,1594,Cardiff Wales,cardiff-wales,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/cardiff-wales/,0,0,no
+city,1595,Coventry,coventry,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/coventry/,1,1,yes
+city,1596,Derby,derby,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/derby/,1,1,yes
+city,1597,Dundee,dundee,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/dundee/,1,1,yes
+city,1598,Dunfermline,dunfermline,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/dunfermline/,1,1,yes
+city,1599,Edinburgh,edinburgh,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/edinburgh/,2,2,yes
+city,1600,Glasgow,glasgow,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/glasgow/,2,2,yes
+city,1601,Hull,hull,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/hull/,1,1,yes
+city,1602,Inverness,inverness,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/inverness/,1,1,yes
+city,1603,Islington,islington,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/islington/,1,1,yes
+city,1604,Leeds,leeds,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/leeds/,1,1,yes
+city,1605,Leicester,leicester,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/leicester/,1,1,yes
+city,1606,Liverpool,liverpool,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/liverpool/,1,1,yes
+city,1607,London,london,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/london/,1,1,yes
+city,1608,Luton,luton,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/luton/,1,1,yes
+city,1609,Manchester,manchester,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/manchester/,1,1,yes
+city,1610,Middlesbrough,middlesbrough,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/middlesbrough/,1,1,yes
+city,1611,Milton Keynes,milton-keynes,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/milton-keynes/,1,1,yes
+city,1612,Newcastle,newcastle,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/newcastle/,1,1,yes
+city,1613,Newport Wales,newport-wales,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/newport-wales/,1,1,yes
+city,1614,Northampton,northampton,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/northampton/,1,1,yes
+city,1615,Norwich,norwich,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/norwich/,1,1,yes
+city,1616,Nottingham,nottingham,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/nottingham/,1,1,yes
+city,1617,Perth Scotland,perth-scotland,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/perth-scotland/,2,2,yes
+city,1618,Peterborough,peterborough,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/peterborough/,1,1,yes
+city,1619,Plymouth,plymouth,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/plymouth/,1,1,yes
+city,1620,Portsmouth,portsmouth,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/portsmouth/,1,1,yes
+city,1621,Rhondda Wales,rhondda-wales,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/rhondda-wales/,1,1,yes
+city,1622,Saint Asaph,saint-asaph,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/saint-asaph/,1,1,yes
+city,1623,Sheffield,sheffield,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/sheffield/,1,1,yes
+city,1624,Southampton,southampton,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/southampton/,1,1,yes
+city,1625,Southend,southend,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/southend/,1,1,yes
+city,1626,St Davids,st-davids,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/st-davids/,1,1,yes
+city,1627,Stirling,stirling,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/stirling/,1,1,yes
+city,1628,Stoke,stoke,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/stoke/,1,1,yes
+city,1629,Swansea,swansea,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/swansea/,2,2,yes
+city,1630,Swansea Wales,swansea-wales,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/swansea-wales/,0,0,no
+city,1631,Swindon,swindon,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/swindon/,1,1,yes
+city,1632,Wolverhampton,wolverhampton,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/wolverhampton/,1,1,yes
+city,1633,Wrexham Wales,wrexham-wales,1583,United Kingdom,Europe,Northern Europe,https://traveltourcare.com/united-kingdom/wrexham-wales/,1,1,yes
+city,1635,Atlanta,atlanta,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/atlanta/,0,0,no
+city,1636,Boston,boston,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/boston/,1,1,yes
+city,1637,California,california,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/california/,1,1,yes
+city,1638,Dallas,dallas,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/dallas/,1,1,yes
+city,1639,Hawaii,hawaii,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/hawaii/,1,1,yes
+city,1640,Houston,houston,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/houston/,1,1,yes
+city,1641,Kansas City,kansas-city,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/kansas-city/,1,1,yes
+city,1642,Los Angeles,los-angeles,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/los-angeles/,1,1,yes
+city,1643,Miami,miami,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/miami/,1,1,yes
+city,1644,New Jersey,new-jersey,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/new-jersey/,1,1,yes
+city,1645,New York,new-york,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/new-york/,1,1,yes
+city,1646,Pennsylvania,pennsylvania,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/pennsylvania/,1,1,yes
+city,1647,Philadelphia,philadelphia,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/philadelphia/,1,1,yes
+city,1648,San Francisco,san-francisco,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/san-francisco/,1,1,yes
+city,1649,Seattle,seattle,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/seattle/,1,1,yes
+city,1650,Washington,washington,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/washington/,1,1,yes
+city,1651,Weed,weed,1634,United States,North America,Northern America,https://traveltourcare.com/united-states/weed/,0,0,no
+city,1654,Andijan,andijan,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/andijan/,2,2,yes
+city,1655,Bukhara,bukhara,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/bukhara/,1,1,yes
+city,1656,Fergana,fergana,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/fergana/,1,1,yes
+city,1657,Jizzakh,jizzakh,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/jizzakh/,1,1,yes
+city,1658,Kokand,kokand,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/kokand/,1,1,yes
+city,1659,Margilan,margilan,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/margilan/,1,1,yes
+city,1660,Namangan,namangan,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/namangan/,1,1,yes
+city,1661,Nukus,nukus,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/nukus/,1,1,yes
+city,1662,Qarshi,qarshi,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/qarshi/,1,1,yes
+city,1663,Samarkand,samarkand,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/samarkand/,1,1,yes
+city,1664,Tashkent,tashkent,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/tashkent/,1,1,yes
+city,1665,Termez,termez,1653,Uzbekistan,Asia,Central Asia,https://traveltourcare.com/uzbekistan/termez/,1,1,yes
+city,1669,Bien Hoa,bien-hoa,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/bien-hoa/,1,1,yes
+city,1670,Buon Ma Thuot,buon-ma-thuot,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/buon-ma-thuot/,1,1,yes
+city,1671,Ca Mau,ca-mau,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/ca-mau/,1,1,yes
+city,1672,Can Tho,can-tho,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/can-tho/,1,1,yes
+city,1673,Da Nang,da-nang,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/da-nang/,1,1,yes
+city,1674,Dalat,dalat,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/dalat/,1,1,yes
+city,1675,Ha Long,ha-long,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/ha-long/,1,1,yes
+city,1676,Hai Duong,hai-duong,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/hai-duong/,1,1,yes
+city,1677,Haiphong,haiphong,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/haiphong/,1,1,yes
+city,1678,Hanoi,hanoi,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/hanoi/,1,1,yes
+city,1679,Ho Chi Minh,ho-chi-minh,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/ho-chi-minh/,0,0,no
+city,1680,Ho Chi Minh City,ho-chi-minh-city,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/ho-chi-minh-city/,6,6,yes
+city,1681,Hoa Lu,hoa-lu,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/hoa-lu/,1,1,yes
+city,1682,Hoi An,hoi-an,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/hoi-an/,1,1,yes
+city,1683,Hue,hue,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/hue/,1,1,yes
+city,1684,Kon Tum,kon-tum,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/kon-tum/,1,1,yes
+city,1685,Long Xuyen,long-xuyen,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/long-xuyen/,1,1,yes
+city,1686,My Tho,my-tho,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/my-tho/,1,1,yes
+city,1687,Nam Dinh,nam-dinh,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/nam-dinh/,3,3,yes
+city,15298,Nam Định,nam-dinh-vietnam,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/nam-dinh-vietnam/,1,1,yes
+city,1688,Nha Trang,nha-trang,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/nha-trang/,1,1,yes
+city,1689,Phan Thiet,phan-thiet,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/phan-thiet/,1,1,yes
+city,1690,Pleiku,pleiku,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/pleiku/,1,1,yes
+city,1691,Quy Nhon,quy-nhon,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/quy-nhon/,1,1,yes
+city,1692,Rach Gia,rach-gia,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/rach-gia/,1,1,yes
+city,1693,Thai,thai,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/thai/,1,1,yes
+city,1694,Thai Nguyen,thai-nguyen,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/thai-nguyen/,1,1,yes
+city,1695,Thanh Hoa,thanh-hoa,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/thanh-hoa/,1,1,yes
+city,1696,Tuy Hoa,tuy-hoa,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/tuy-hoa/,4,4,yes
+city,1697,Viet Tri,viet-tri,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/viet-tri/,1,1,yes
+city,1698,Vinh,vinh,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/vinh/,1,1,yes
+city,1699,Vung Tau,vung-tau,1668,Vietnam,Asia,South-Eastern Asia,https://traveltourcare.com/vietnam/vung-tau/,1,1,yes
+city,1702,Chingola,chingola,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/chingola/,1,1,yes
+city,1703,Chipata,chipata,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/chipata/,1,1,yes
+city,15300,Kabwe,kabwe,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/kabwe/,1,1,yes
+city,1704,Kabwe Zambia,kabwe-zambia,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/kabwe-zambia/,0,0,no
+city,1705,Kafue,kafue,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/kafue/,1,1,yes
+city,1706,Kitwe,kitwe,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/kitwe/,1,1,yes
+city,1707,Livingstone,livingstone,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/livingstone/,1,1,yes
+city,1708,Lusaka Zambia,lusaka-zambia,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/lusaka-zambia/,1,1,yes
+city,1709,Ndola,ndola,1701,Zambia,Africa,Eastern Africa,https://traveltourcare.com/zambia/ndola/,1,1,yes
+city,1711,Bulawayo,bulawayo,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/bulawayo/,1,1,yes
+city,1712,Chitungwiza,chitungwiza,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/chitungwiza/,1,1,yes
+city,15297,Gweru,gweru,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/gweru/,1,1,yes
+city,1713,Gweru Zimbabwe,gweru-zimbabwe,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/gweru-zimbabwe/,0,0,no
+city,1714,Harare,harare,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/harare/,2,2,yes
+city,1715,Kadoma,kadoma,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/kadoma/,1,1,yes
+city,1716,Kwekwe,kwekwe,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/kwekwe/,1,1,yes
+city,1717,Masvingo,masvingo,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/masvingo/,1,1,yes
+city,15299,Mutare,mutare,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/mutare/,1,1,yes
+city,1718,Mutare Zimbabwe,mutare-zimbabwe,1710,Zimbabwe,Africa,Eastern Africa,https://traveltourcare.com/zimbabwe/mutare-zimbabwe/,0,0,no

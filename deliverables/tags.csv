@@ -1,0 +1,398 @@
+id,name,slug,taxonomy,wp_reported_count,pattern
+73,indoor growing,indoor-growing,post_tag,0,editorial
+74,outdoor cultivation,outdoor-cultivation,post_tag,0,editorial
+78,seed preparation,seed-preparation,post_tag,0,editorial
+79,seed germination,seed-germination,post_tag,0,editorial
+80,cloning cannabis,cloning-cannabis,post_tag,0,editorial
+83,cbd,cbd,post_tag,0,editorial
+84,thc,thc,post_tag,0,editorial
+85,cannabinoids,cannabinoids,post_tag,3,editorial
+89,cannabis strains,cannabis-strains,post_tag,0,editorial
+90,cannabis genetics,cannabis-genetics,post_tag,0,editorial
+93,sleep disorders,sleep-disorders,post_tag,0,editorial
+95,epilepsy treatment,epilepsy-treatment,post_tag,0,editorial
+99,europe cannabis laws,europe-cannabis-laws,post_tag,0,editorial
+100,north america market,north-america-market,post_tag,0,editorial
+103,decriminalization,decriminalization,post_tag,0,editorial
+104,medical cannabis laws,medical-cannabis-laws,post_tag,0,editorial
+106,ethical farming,ethical-farming,post_tag,0,editorial
+107,responsible use,responsible-use,post_tag,0,editorial
+108,cannabis startup,cannabis-startup,post_tag,1,editorial
+116,regenerative farming,regenerative-farming,post_tag,0,editorial
+119,cannabis purchasing tips,cannabis-purchasing-tips,post_tag,0,editorial
+120,buying weed giude,buying-weed-giude,post_tag,0,editorial
+121,weed friendly travel tips,weed-friendly-travel-tips,post_tag,0,editorial
+122,maurijuana market,maurijuana-market,post_tag,0,editorial
+123,cannabis dispensaries,cannabis-dispensaries,post_tag,0,editorial
+124,finding quality weed,finding-quality-weed,post_tag,1,editorial
+125,how to buy weed,finding-quality-weed-2,post_tag,1,editorial
+126,cannabis tourism,cannabis-tourism,post_tag,0,editorial
+127,maurijuana shopping,maurijuana-shopping,post_tag,0,editorial
+128,best cannabis strain,best-cannabis-strain,post_tag,0,editorial
+129,weed culture,weed-culture,post_tag,0,editorial
+130,maurijuana vendors,maurijuana-vendors,post_tag,0,editorial
+131,buying drugs,buying-drugs,post_tag,0,editorial
+132,weed shop,weed-shop,post_tag,0,editorial
+133,hashish,hashish,post_tag,0,editorial
+134,weed consumption,weed-consumption,post_tag,0,editorial
+135,maurijuana culture,maurijuana-culture,post_tag,0,editorial
+137,travel tips,travel-tips,post_tag,0,editorial
+138,legal weed,legal-weed,post_tag,0,editorial
+139,weed experiences,weed-experiences,post_tag,0,editorial
+140,exploring weed,exploring-weed,post_tag,0,editorial
+141,best place to buy weed,best-place-to-buy-weed,post_tag,0,editorial
+142,Cannabis vacation spots,cannabis-vacation-spots,post_tag,0,destination_template
+143,THC effects on health,thc-effects-on-health,post_tag,3,editorial
+144,Weed for beginners,weed-for-beginners,post_tag,0,destination_template
+145,Buying cannabis online,buying-cannabis-online,post_tag,0,editorial
+146,Marijuana health benefits,marijuana-health-benefits,post_tag,0,editorial
+147,Cannabis for pain relief,cannabis-for-pain-relief,post_tag,0,destination_template
+148,Weed strains for sleep,weed-strains-for-sleep,post_tag,0,destination_template
+149,Legal marijuana guide,legal-marijuana-guide,post_tag,0,editorial
+150,CBD vs THC benefits,cbd-vs-thc-benefits,post_tag,0,editorial
+151,Exploring cannabis tourism,exploring-cannabis-tourism,post_tag,0,editorial
+152,Weed tourism hotspots,weed-tourism-hotspots,post_tag,0,destination_template
+153,Marijuana legalization news,marijuana-legalization-news,post_tag,0,editorial
+154,Cannabis edibles guide,cannabis-edibles-guide,post_tag,0,destination_template
+155,Weed delivery service,weed-delivery-service,post_tag,0,destination_template
+156,Marijuana laws by state,marijuana-laws-by-state,post_tag,0,editorial
+157,How to grow weed,how-to-grow-weed,post_tag,0,editorial
+158,High THC strains,high-thc-strains,post_tag,0,editorial
+159,Cannabis oil benefits,cannabis-oil-benefits,post_tag,0,destination_template
+160,Weed consumption methods,weed-consumption-methods,post_tag,0,destination_template
+161,THC dosage for pain,thc-dosage-for-pain,post_tag,0,editorial
+162,Best marijuana strains,best-marijuana-strains,post_tag,0,editorial
+163,How to smoke weed,how-to-smoke-weed,post_tag,0,editorial
+164,Cannabis lifestyle,cannabis-lifestyle,post_tag,6,destination_template
+165,Weed for anxiety,weed-for-anxiety,post_tag,0,destination_template
+166,Weed for relaxation,weed-for-relaxation,post_tag,0,destination_template
+167,Cannabis usage tips,cannabis-usage-tips,post_tag,1,destination_template
+168,Weed smoking devices,weed-smoking-devices,post_tag,0,destination_template
+169,Cannabis infused products,cannabis-infused-products,post_tag,0,destination_template
+170,THC for stress relief,thc-for-stress-relief,post_tag,0,editorial
+171,Marijuana health risks,marijuana-health-risks,post_tag,0,editorial
+172,Weed for mental health,weed-for-mental-health,post_tag,0,destination_template
+173,Weed for chronic pain,weed-for-chronic-pain,post_tag,0,destination_template
+174,Marijuana vape pen guide,marijuana-vape-pen-guide,post_tag,0,editorial
+175,THC gummies benefits,thc-gummies-benefits,post_tag,0,editorial
+176,Cannabis strains for beginners,cannabis-strains-for-beginners,post_tag,0,destination_template
+177,Best weed edibles,best-weed-edibles,post_tag,0,editorial
+178,Marijuana safety tips,marijuana-safety-tips,post_tag,0,editorial
+181,How marijuana helps with cognitive function,how-marijuana-helps-with-cognitive-function,post_tag,0,editorial
+282,THC for headaches,thc-for-headaches,post_tag,0,editorial
+283,CBD and THC benefits,cbd-and-thc-benefits,post_tag,0,editorial
+284,Weed-based skin care,weed-based-skin-care,post_tag,0,editorial
+285,Marijuana and fitness,marijuana-and-fitness,post_tag,0,editorial
+286,How to roll a joint,how-to-roll-a-joint,post_tag,0,editorial
+287,Cannabis cooking classes,cannabis-cooking-classes,post_tag,0,destination_template
+288,Weed culture around the world,weed-culture-around-the-world,post_tag,1,destination_template
+289,THC pain relief products,thc-pain-relief-products,post_tag,0,editorial
+290,Edible cannabis recipes,edible-cannabis-recipes,post_tag,0,editorial
+291,Cannabis for focus,cannabis-for-focus,post_tag,0,destination_template
+292,Weed facts everyone should know,weed-facts-everyone-should-know,post_tag,0,destination_template
+293,How to store weed properly,how-to-store-weed-properly,post_tag,0,editorial
+294,Marijuana plants for beginners,marijuana-plants-for-beginners,post_tag,0,editorial
+295,CBD cannabis oil guide,cbd-cannabis-oil-guide,post_tag,0,editorial
+296,THC vs CBD for pain,thc-vs-cbd-for-pain,post_tag,0,editorial
+297,How to use a bong,how-to-use-a-bong,post_tag,0,editorial
+298,How to find medical marijuana,how-to-find-medical-marijuana,post_tag,0,editorial
+299,Cannabis delivery app,cannabis-delivery-app,post_tag,0,destination_template
+300,How marijuana helps with insomnia,how-marijuana-helps-with-insomnia,post_tag,0,editorial
+301,Weed and creativity,weed-and-creativity,post_tag,0,destination_template
+302,Smoking weed in public,smoking-weed-in-public,post_tag,0,editorial
+303,CBD oil for stress,cbd-oil-for-stress,post_tag,0,editorial
+304,THC tinctures for health,thc-tinctures-for-health,post_tag,0,editorial
+305,Cannabis shop near me,cannabis-shop-near-me,post_tag,0,destination_template
+306,Marijuana medicinal uses,marijuana-medicinal-uses,post_tag,0,editorial
+307,How weed helps with PTSD,how-weed-helps-with-ptsd,post_tag,0,editorial
+308,Best cannabis retailers,best-cannabis-retailers,post_tag,0,editorial
+309,Cannabis for muscle pain,cannabis-for-muscle-pain,post_tag,0,destination_template
+310,Smoking weed for health benefits,smoking-weed-for-health-benefits,post_tag,0,editorial
+311,Cannabis tourism destinations,cannabis-tourism-destinations,post_tag,0,destination_template
+312,Weed smoking etiquette,weed-smoking-etiquette,post_tag,0,destination_template
+313,Marijuana and mental health,marijuana-and-mental-health,post_tag,0,editorial
+314,Cannabis dosage for pain management,cannabis-dosage-for-pain-management,post_tag,0,destination_template
+315,Weed delivery to your door,weed-delivery-to-your-door,post_tag,0,destination_template
+316,THC and brain health,thc-and-brain-health,post_tag,0,editorial
+317,How to make cannabis oil,how-to-make-cannabis-oil,post_tag,0,editorial
+318,Growing your own marijuana,growing-your-own-marijuana,post_tag,0,editorial
+319,Cannabis tinctures for sleep,cannabis-tinctures-for-sleep,post_tag,0,destination_template
+320,THC for stress management,thc-for-stress-management,post_tag,0,editorial
+321,Weed for energy,weed-for-energy,post_tag,0,destination_template
+322,How to make weed tea,how-to-make-weed-tea,post_tag,0,editorial
+323,Cannabis smoking and lung health,cannabis-smoking-and-lung-health,post_tag,0,destination_template
+324,Legal marijuana tourism in California,legal-marijuana-tourism-in-california,post_tag,1,editorial
+325,THC vs CBD in health treatments,thc-vs-cbd-in-health-treatments,post_tag,0,editorial
+326,Benefits of marijuana for arthritis,benefits-of-marijuana-for-arthritis,post_tag,0,editorial
+327,Marijuana and its benefits for sleep,marijuana-and-its-benefits-for-sleep,post_tag,0,editorial
+328,THC-infused edibles recipes,thc-infused-edibles-recipes,post_tag,0,editorial
+329,Where to buy cannabis seeds,where-to-buy-cannabis-seeds,post_tag,0,editorial
+330,Weed and workout recovery,weed-and-workout-recovery,post_tag,0,destination_template
+331,Marijuana infused drinks,marijuana-infused-drinks,post_tag,0,editorial
+332,Marijuana consumption and health,marijuana-consumption-and-health,post_tag,0,editorial
+333,How marijuana improves mood,how-marijuana-improves-mood,post_tag,0,editorial
+334,Weed for managing chronic fatigue,weed-for-managing-chronic-fatigue,post_tag,0,destination_template
+335,Marijuana and weight loss benefits,marijuana-and-weight-loss-benefits,post_tag,0,editorial
+336,THC and cannabis products for focus,thc-and-cannabis-products-for-focus,post_tag,0,editorial
+337,Weed for improving mood naturally,weed-for-improving-mood-naturally,post_tag,0,destination_template
+338,THC and its role in managing health,thc-and-its-role-in-managing-health,post_tag,0,editorial
+339,How marijuana supports physical wellness,how-marijuana-supports-physical-wellness,post_tag,0,editorial
+340,THC for reducing inflammation,thc-for-reducing-inflammation,post_tag,0,editorial
+341,Cannabis products for mood stabilization,cannabis-products-for-mood-stabilization,post_tag,0,destination_template
+342,THC for sleep disorders,thc-for-sleep-disorders,post_tag,0,editorial
+344,cannabinoidsCannabis lifestyleTHC effects on health,cannabinoidscannabis-lifestylethc-effects-on-health,post_tag,0,editorial
+1719,Weed in Kenya,weed-in-kenya,post_tag,1,destination_template
+1720,Cannabis in Kenya,cannabis-in-kenya,post_tag,1,destination_template
+1721,cannabis laws Kenya,cannabis-laws-kenya,post_tag,1,destination_template
+1722,CBD legality Kenya,cbd-legality-kenya,post_tag,1,destination_template
+1723,drug laws Kenya,drug-laws-kenya,post_tag,1,destination_template
+1724,weed prices Kenya,weed-prices-kenya,post_tag,1,destination_template
+1725,nightlife weed Kenya,nightlife-weed-kenya,post_tag,1,destination_template
+1726,marijuana culture Kenya,marijuana-culture-kenya,post_tag,1,destination_template
+1727,weed tourism Kenya,weed-tourism-kenya,post_tag,1,destination_template
+1728,tourist safety Kenya,tourist-safety-kenya,post_tag,1,destination_template
+1729,Weed in Zoetermeer Netherlands,weed-in-zoetermeer-netherlands,post_tag,1,destination_template
+1730,Cannabis in Zoetermeer Netherlands,cannabis-in-zoetermeer-netherlands,post_tag,1,destination_template
+1731,cannabis laws Zoetermeer Netherlands,cannabis-laws-zoetermeer-netherlands,post_tag,1,destination_template
+1732,CBD legality Zoetermeer Netherlands,cbd-legality-zoetermeer-netherlands,post_tag,1,destination_template
+1733,drug laws Zoetermeer Netherlands,drug-laws-zoetermeer-netherlands,post_tag,1,destination_template
+1734,weed prices Zoetermeer Netherlands,weed-prices-zoetermeer-netherlands,post_tag,1,destination_template
+1735,nightlife weed Zoetermeer Netherlands,nightlife-weed-zoetermeer-netherlands,post_tag,1,destination_template
+1736,marijuana culture Zoetermeer Netherlands,marijuana-culture-zoetermeer-netherlands,post_tag,1,destination_template
+1737,weed tourism Zoetermeer Netherlands,weed-tourism-zoetermeer-netherlands,post_tag,1,destination_template
+1738,tourist safety Zoetermeer Netherlands,tourist-safety-zoetermeer-netherlands,post_tag,1,destination_template
+1739,Weed in Nicosia Cyprus,weed-in-nicosia-cyprus,post_tag,1,destination_template
+1740,Cannabis in Nicosia Cyprus,cannabis-in-nicosia-cyprus,post_tag,1,destination_template
+1741,cannabis laws Nicosia Cyprus,cannabis-laws-nicosia-cyprus,post_tag,1,destination_template
+1742,CBD legality Nicosia Cyprus,cbd-legality-nicosia-cyprus,post_tag,1,destination_template
+1743,drug laws Nicosia Cyprus,drug-laws-nicosia-cyprus,post_tag,1,destination_template
+1744,weed prices Nicosia Cyprus,weed-prices-nicosia-cyprus,post_tag,1,destination_template
+1745,nightlife weed Nicosia Cyprus,nightlife-weed-nicosia-cyprus,post_tag,1,destination_template
+1746,marijuana culture Nicosia Cyprus,marijuana-culture-nicosia-cyprus,post_tag,1,destination_template
+1747,weed tourism Nicosia Cyprus,weed-tourism-nicosia-cyprus,post_tag,1,destination_template
+1748,tourist safety Nicosia Cyprus,tourist-safety-nicosia-cyprus,post_tag,1,destination_template
+1749,Weed in Elazig Turkey,weed-in-elazig-turkey,post_tag,2,destination_template
+1750,Cannabis in Elazig Turkey,cannabis-in-elazig-turkey,post_tag,1,destination_template
+1751,cannabis laws Elazig Turkey,cannabis-laws-elazig-turkey,post_tag,1,destination_template
+1752,CBD legality Elazig Turkey,cbd-legality-elazig-turkey,post_tag,1,destination_template
+1753,drug laws Elazig Turkey,drug-laws-elazig-turkey,post_tag,1,destination_template
+1754,weed prices Elazig Turkey,weed-prices-elazig-turkey,post_tag,1,destination_template
+1755,nightlife weed Elazig Turkey,nightlife-weed-elazig-turkey,post_tag,1,destination_template
+1756,marijuana culture Elazig Turkey,marijuana-culture-elazig-turkey,post_tag,1,destination_template
+1757,weed tourism Elazig Turkey,weed-tourism-elazig-turkey,post_tag,1,destination_template
+1758,tourist safety Elazig Turkey,tourist-safety-elazig-turkey,post_tag,1,destination_template
+1759,Weed in Mersin Turkey,weed-in-mersin-turkey,post_tag,2,destination_template
+1760,Cannabis in Mersin Turkey,cannabis-in-mersin-turkey,post_tag,2,destination_template
+1761,cannabis laws Mersin Turkey,cannabis-laws-mersin-turkey,post_tag,2,destination_template
+1762,CBD legality Mersin Turkey,cbd-legality-mersin-turkey,post_tag,2,destination_template
+1763,drug laws Mersin Turkey,drug-laws-mersin-turkey,post_tag,2,destination_template
+1764,weed prices Mersin Turkey,weed-prices-mersin-turkey,post_tag,2,destination_template
+1765,nightlife weed Mersin Turkey,nightlife-weed-mersin-turkey,post_tag,2,destination_template
+1766,marijuana culture Mersin Turkey,marijuana-culture-mersin-turkey,post_tag,2,destination_template
+1767,weed tourism Mersin Turkey,weed-tourism-mersin-turkey,post_tag,2,destination_template
+1768,tourist safety Mersin Turkey,tourist-safety-mersin-turkey,post_tag,2,destination_template
+1769,Weed in Pardubice Czechia,weed-in-pardubice-czechia,post_tag,1,destination_template
+1770,Cannabis in Pardubice Czechia,cannabis-in-pardubice-czechia,post_tag,1,destination_template
+1771,cannabis laws Pardubice Czechia,cannabis-laws-pardubice-czechia,post_tag,1,destination_template
+1772,CBD legality Pardubice Czechia,cbd-legality-pardubice-czechia,post_tag,1,destination_template
+1773,drug laws Pardubice Czechia,drug-laws-pardubice-czechia,post_tag,1,destination_template
+1774,weed prices Pardubice Czechia,weed-prices-pardubice-czechia,post_tag,1,destination_template
+1775,nightlife weed Pardubice Czechia,nightlife-weed-pardubice-czechia,post_tag,1,destination_template
+1776,marijuana culture Pardubice Czechia,marijuana-culture-pardubice-czechia,post_tag,1,destination_template
+1777,weed tourism Pardubice Czechia,weed-tourism-pardubice-czechia,post_tag,1,destination_template
+1778,tourist safety Pardubice Czechia,tourist-safety-pardubice-czechia,post_tag,1,destination_template
+1779,Weed in Austria,weed-in-austria,post_tag,3,destination_template
+1780,Cannabis in Austria,cannabis-in-austria,post_tag,3,destination_template
+1781,cannabis laws Austria,cannabis-laws-austria,post_tag,3,destination_template
+1782,CBD legality Austria,cbd-legality-austria,post_tag,3,destination_template
+1783,drug laws Austria,drug-laws-austria,post_tag,3,destination_template
+1784,weed prices Austria,weed-prices-austria,post_tag,3,destination_template
+1785,nightlife weed Austria,nightlife-weed-austria,post_tag,3,destination_template
+1786,marijuana culture Austria,marijuana-culture-austria,post_tag,3,destination_template
+1787,weed tourism Austria,weed-tourism-austria,post_tag,3,destination_template
+1788,tourist safety Austria,tourist-safety-austria,post_tag,3,destination_template
+1789,Weed in Handan,weed-in-handan,post_tag,1,destination_template
+1790,Cannabis in Handan,cannabis-in-handan,post_tag,1,destination_template
+1791,cannabis laws Handan,cannabis-laws-handan,post_tag,1,destination_template
+1792,CBD legality Handan,cbd-legality-handan,post_tag,1,destination_template
+1793,drug laws Handan,drug-laws-handan,post_tag,1,destination_template
+1794,weed prices Handan,weed-prices-handan,post_tag,1,destination_template
+1795,nightlife weed Handan,nightlife-weed-handan,post_tag,1,destination_template
+1796,marijuana culture Handan,marijuana-culture-handan,post_tag,1,destination_template
+1797,weed tourism Handan,weed-tourism-handan,post_tag,1,destination_template
+1798,tourist safety Handan,tourist-safety-handan,post_tag,1,destination_template
+1799,Weed in Tangshan,weed-in-tangshan,post_tag,1,destination_template
+1800,Cannabis in Tangshan,cannabis-in-tangshan,post_tag,1,destination_template
+1801,cannabis laws Tangshan,cannabis-laws-tangshan,post_tag,1,destination_template
+1802,CBD legality Tangshan,cbd-legality-tangshan,post_tag,1,destination_template
+1803,drug laws Tangshan,drug-laws-tangshan,post_tag,1,destination_template
+1804,weed prices Tangshan,weed-prices-tangshan,post_tag,1,destination_template
+1805,nightlife weed Tangshan,nightlife-weed-tangshan,post_tag,1,destination_template
+1806,marijuana culture Tangshan,marijuana-culture-tangshan,post_tag,1,destination_template
+1807,weed tourism Tangshan,weed-tourism-tangshan,post_tag,1,destination_template
+1808,tourist safety Tangshan,tourist-safety-tangshan,post_tag,1,destination_template
+1809,Weed in Dhahran,weed-in-dhahran,post_tag,1,destination_template
+1810,Cannabis in Dhahran,cannabis-in-dhahran,post_tag,1,destination_template
+1811,cannabis laws Dhahran,cannabis-laws-dhahran,post_tag,1,destination_template
+1812,CBD legality Dhahran,cbd-legality-dhahran,post_tag,1,destination_template
+1813,drug laws Dhahran,drug-laws-dhahran,post_tag,1,destination_template
+1814,weed prices Dhahran,weed-prices-dhahran,post_tag,1,destination_template
+1815,nightlife weed Dhahran,nightlife-weed-dhahran,post_tag,1,destination_template
+1816,marijuana culture Dhahran,marijuana-culture-dhahran,post_tag,1,destination_template
+1817,weed tourism Dhahran,weed-tourism-dhahran,post_tag,1,destination_template
+1818,tourist safety Dhahran,tourist-safety-dhahran,post_tag,1,destination_template
+1819,Weed in Warsaw,weed-in-warsaw,post_tag,1,destination_template
+1820,Cannabis in Warsaw,cannabis-in-warsaw,post_tag,1,destination_template
+1821,cannabis laws Warsaw,cannabis-laws-warsaw,post_tag,1,destination_template
+1822,CBD legality Warsaw,cbd-legality-warsaw,post_tag,1,destination_template
+1823,drug laws Warsaw,drug-laws-warsaw,post_tag,1,destination_template
+1824,weed prices Warsaw,weed-prices-warsaw,post_tag,1,destination_template
+1825,nightlife weed Warsaw,nightlife-weed-warsaw,post_tag,1,destination_template
+1826,marijuana culture Warsaw,marijuana-culture-warsaw,post_tag,1,destination_template
+1827,weed tourism Warsaw,weed-tourism-warsaw,post_tag,1,destination_template
+1828,tourist safety Warsaw,tourist-safety-warsaw,post_tag,1,destination_template
+1829,Weed in Gdansk,weed-in-gdansk,post_tag,1,destination_template
+1830,Cannabis in Gdansk,cannabis-in-gdansk,post_tag,1,destination_template
+1831,cannabis laws Gdansk,cannabis-laws-gdansk,post_tag,1,destination_template
+1832,CBD legality Gdansk,cbd-legality-gdansk,post_tag,1,destination_template
+1833,drug laws Gdansk,drug-laws-gdansk,post_tag,1,destination_template
+1834,weed prices Gdansk,weed-prices-gdansk,post_tag,1,destination_template
+1835,nightlife weed Gdansk,nightlife-weed-gdansk,post_tag,1,destination_template
+1836,marijuana culture Gdansk,marijuana-culture-gdansk,post_tag,1,destination_template
+1837,weed tourism Gdansk,weed-tourism-gdansk,post_tag,1,destination_template
+1838,tourist safety Gdansk,tourist-safety-gdansk,post_tag,1,destination_template
+1839,Weed in Wroclaw,weed-in-wroclaw,post_tag,1,destination_template
+1840,Cannabis in Wroclaw,cannabis-in-wroclaw,post_tag,1,destination_template
+1841,cannabis laws Wroclaw,cannabis-laws-wroclaw,post_tag,1,destination_template
+1842,CBD legality Wroclaw,cbd-legality-wroclaw,post_tag,1,destination_template
+1843,drug laws Wroclaw,drug-laws-wroclaw,post_tag,1,destination_template
+1844,weed prices Wroclaw,weed-prices-wroclaw,post_tag,1,destination_template
+1845,nightlife weed Wroclaw,nightlife-weed-wroclaw,post_tag,1,destination_template
+1846,marijuana culture Wroclaw,marijuana-culture-wroclaw,post_tag,1,destination_template
+1847,weed tourism Wroclaw,weed-tourism-wroclaw,post_tag,1,destination_template
+1848,tourist safety Wroclaw,tourist-safety-wroclaw,post_tag,1,destination_template
+1849,Weed in Katowice,weed-in-katowice,post_tag,1,destination_template
+1850,Cannabis in Katowice,cannabis-in-katowice,post_tag,1,destination_template
+1851,cannabis laws Katowice,cannabis-laws-katowice,post_tag,1,destination_template
+1852,CBD legality Katowice,cbd-legality-katowice,post_tag,1,destination_template
+1853,drug laws Katowice,drug-laws-katowice,post_tag,1,destination_template
+1854,weed prices Katowice,weed-prices-katowice,post_tag,1,destination_template
+1855,nightlife weed Katowice,nightlife-weed-katowice,post_tag,1,destination_template
+1856,marijuana culture Katowice,marijuana-culture-katowice,post_tag,1,destination_template
+1857,weed tourism Katowice,weed-tourism-katowice,post_tag,1,destination_template
+1858,tourist safety Katowice,tourist-safety-katowice,post_tag,1,destination_template
+1859,Weed in Bialystok,weed-in-bialystok,post_tag,1,destination_template
+1860,Cannabis in Bialystok,cannabis-in-bialystok,post_tag,1,destination_template
+1861,cannabis laws Bialystok,cannabis-laws-bialystok,post_tag,1,destination_template
+1862,CBD legality Bialystok,cbd-legality-bialystok,post_tag,1,destination_template
+1863,drug laws Bialystok,drug-laws-bialystok,post_tag,1,destination_template
+1864,weed prices Bialystok,weed-prices-bialystok,post_tag,1,destination_template
+1865,nightlife weed Bialystok,nightlife-weed-bialystok,post_tag,1,destination_template
+1866,marijuana culture Bialystok,marijuana-culture-bialystok,post_tag,1,destination_template
+1867,weed tourism Bialystok,weed-tourism-bialystok,post_tag,1,destination_template
+1868,tourist safety Bialystok,tourist-safety-bialystok,post_tag,1,destination_template
+1869,Weed in Gdynia,weed-in-gdynia,post_tag,1,destination_template
+1870,Cannabis in Gdynia,cannabis-in-gdynia,post_tag,1,destination_template
+1871,cannabis laws Gdynia,cannabis-laws-gdynia,post_tag,1,destination_template
+1872,CBD legality Gdynia,cbd-legality-gdynia,post_tag,1,destination_template
+1873,drug laws Gdynia,drug-laws-gdynia,post_tag,1,destination_template
+1877,weed tourism Gdynia,weed-tourism-gdynia,post_tag,1,destination_template
+1878,tourist safety Gdynia,tourist-safety-gdynia,post_tag,1,destination_template
+1879,Weed in Szczecin,weed-in-szczecin,post_tag,1,destination_template
+1880,Cannabis in Szczecin,cannabis-in-szczecin,post_tag,1,destination_template
+1881,cannabis laws Szczecin,cannabis-laws-szczecin,post_tag,1,destination_template
+1882,CBD legality Szczecin,cbd-legality-szczecin,post_tag,1,destination_template
+1883,drug laws Szczecin,drug-laws-szczecin,post_tag,1,destination_template
+1884,weed prices Szczecin,weed-prices-szczecin,post_tag,1,destination_template
+1885,nightlife weed Szczecin,nightlife-weed-szczecin,post_tag,1,destination_template
+1886,marijuana culture Szczecin,marijuana-culture-szczecin,post_tag,1,destination_template
+1887,weed tourism Szczecin,weed-tourism-szczecin,post_tag,1,destination_template
+1888,tourist safety Szczecin,tourist-safety-szczecin,post_tag,1,destination_template
+1889,Weed in Almaty,weed-in-almaty,post_tag,1,destination_template
+1890,Cannabis in Almaty,cannabis-in-almaty,post_tag,1,destination_template
+1891,cannabis laws Almaty,cannabis-laws-almaty,post_tag,1,destination_template
+1892,CBD legality Almaty,cbd-legality-almaty,post_tag,1,destination_template
+1893,drug laws Almaty,drug-laws-almaty,post_tag,1,destination_template
+1894,weed prices Almaty,weed-prices-almaty,post_tag,1,destination_template
+1895,nightlife weed Almaty,nightlife-weed-almaty,post_tag,1,destination_template
+1896,marijuana culture Almaty,marijuana-culture-almaty,post_tag,1,destination_template
+1897,weed tourism Almaty,weed-tourism-almaty,post_tag,1,destination_template
+1898,tourist safety Almaty,tourist-safety-almaty,post_tag,1,destination_template
+1899,Weed in Kostanay,weed-in-kostanay,post_tag,1,destination_template
+1900,Cannabis in Kostanay,cannabis-in-kostanay,post_tag,1,destination_template
+1901,cannabis laws Kostanay,cannabis-laws-kostanay,post_tag,1,destination_template
+1902,CBD legality Kostanay,cbd-legality-kostanay,post_tag,1,destination_template
+1903,drug laws Kostanay,drug-laws-kostanay,post_tag,1,destination_template
+1904,weed prices Kostanay,weed-prices-kostanay,post_tag,1,destination_template
+1905,nightlife weed Kostanay,nightlife-weed-kostanay,post_tag,1,destination_template
+1906,marijuana culture Kostanay,marijuana-culture-kostanay,post_tag,1,destination_template
+1907,weed tourism Kostanay,weed-tourism-kostanay,post_tag,1,destination_template
+1908,tourist safety Kostanay,tourist-safety-kostanay,post_tag,1,destination_template
+1909,Weed in Kyzylorda,weed-in-kyzylorda,post_tag,1,destination_template
+1910,Cannabis in Kyzylorda,cannabis-in-kyzylorda,post_tag,1,destination_template
+1911,cannabis laws Kyzylorda,cannabis-laws-kyzylorda,post_tag,1,destination_template
+1912,CBD legality Kyzylorda,cbd-legality-kyzylorda,post_tag,1,destination_template
+1913,drug laws Kyzylorda,drug-laws-kyzylorda,post_tag,1,destination_template
+1914,weed prices Kyzylorda,weed-prices-kyzylorda,post_tag,1,destination_template
+1915,nightlife weed Kyzylorda,nightlife-weed-kyzylorda,post_tag,1,destination_template
+1916,marijuana culture Kyzylorda,marijuana-culture-kyzylorda,post_tag,1,destination_template
+1917,weed tourism Kyzylorda,weed-tourism-kyzylorda,post_tag,1,destination_template
+1918,tourist safety Kyzylorda,tourist-safety-kyzylorda,post_tag,1,destination_template
+1919,Weed in Nabinagar,weed-in-nabinagar,post_tag,0,destination_template
+1920,Cannabis in Nabinagar,cannabis-in-nabinagar,post_tag,0,destination_template
+1921,cannabis laws Nabinagar,cannabis-laws-nabinagar,post_tag,0,destination_template
+1922,CBD legality Nabinagar,cbd-legality-nabinagar,post_tag,0,destination_template
+1923,drug laws Nabinagar,drug-laws-nabinagar,post_tag,0,destination_template
+1924,weed prices Nabinagar,weed-prices-nabinagar,post_tag,0,destination_template
+1925,nightlife weed Nabinagar,nightlife-weed-nabinagar,post_tag,0,destination_template
+1926,marijuana culture Nabinagar,marijuana-culture-nabinagar,post_tag,0,destination_template
+1927,weed tourism Nabinagar,weed-tourism-nabinagar,post_tag,0,destination_template
+1928,tourist safety Nabinagar,tourist-safety-nabinagar,post_tag,0,destination_template
+1929,Weed in Sylhet Bangladesh,weed-in-sylhet-bangladesh,post_tag,1,destination_template
+1930,Cannabis in Sylhet Bangladesh,cannabis-in-sylhet-bangladesh,post_tag,1,destination_template
+1931,cannabis laws Sylhet Bangladesh,cannabis-laws-sylhet-bangladesh,post_tag,1,destination_template
+1932,CBD legality Sylhet Bangladesh,cbd-legality-sylhet-bangladesh,post_tag,1,destination_template
+1933,drug laws Sylhet Bangladesh,drug-laws-sylhet-bangladesh,post_tag,1,destination_template
+1934,weed prices Sylhet Bangladesh,weed-prices-sylhet-bangladesh,post_tag,1,destination_template
+1935,nightlife weed Sylhet Bangladesh,nightlife-weed-sylhet-bangladesh,post_tag,1,destination_template
+1936,marijuana culture Sylhet Bangladesh,marijuana-culture-sylhet-bangladesh,post_tag,1,destination_template
+1937,weed tourism Sylhet Bangladesh,weed-tourism-sylhet-bangladesh,post_tag,1,destination_template
+1938,tourist safety Sylhet Bangladesh,tourist-safety-sylhet-bangladesh,post_tag,1,destination_template
+1939,Weed in Rajshahi,weed-in-rajshahi,post_tag,1,destination_template
+1940,Cannabis in Rajshahi,cannabis-in-rajshahi,post_tag,1,destination_template
+1941,cannabis laws Rajshahi,cannabis-laws-rajshahi,post_tag,1,destination_template
+1942,CBD legality Rajshahi,cbd-legality-rajshahi,post_tag,1,destination_template
+1943,drug laws Rajshahi,drug-laws-rajshahi,post_tag,1,destination_template
+1944,weed prices Rajshahi,weed-prices-rajshahi,post_tag,1,destination_template
+1945,nightlife weed Rajshahi,nightlife-weed-rajshahi,post_tag,1,destination_template
+1946,marijuana culture Rajshahi,marijuana-culture-rajshahi,post_tag,1,destination_template
+1947,weed tourism Rajshahi,weed-tourism-rajshahi,post_tag,1,destination_template
+1948,tourist safety Rajshahi,tourist-safety-rajshahi,post_tag,1,destination_template
+1949,Weed in Tauranga New Zealand,weed-in-tauranga-new-zealand,post_tag,1,destination_template
+1950,Cannabis in Tauranga New Zealand,cannabis-in-tauranga-new-zealand,post_tag,1,destination_template
+1951,cannabis laws Tauranga New Zealand,cannabis-laws-tauranga-new-zealand,post_tag,1,destination_template
+1952,CBD legality Tauranga New Zealand,cbd-legality-tauranga-new-zealand,post_tag,1,destination_template
+1953,drug laws Tauranga New Zealand,drug-laws-tauranga-new-zealand,post_tag,1,destination_template
+1954,weed prices Tauranga New Zealand,weed-prices-tauranga-new-zealand,post_tag,1,destination_template
+1955,nightlife weed Tauranga New Zealand,nightlife-weed-tauranga-new-zealand,post_tag,1,destination_template
+1956,marijuana culture Tauranga New Zealand,marijuana-culture-tauranga-new-zealand,post_tag,1,destination_template
+1957,weed tourism Tauranga New Zealand,weed-tourism-tauranga-new-zealand,post_tag,1,destination_template
+1958,tourist safety Tauranga New Zealand,tourist-safety-tauranga-new-zealand,post_tag,1,destination_template
+1959,Weed in Queenstown,weed-in-queenstown,post_tag,1,destination_template
+1960,Cannabis in Queenstown,cannabis-in-queenstown,post_tag,1,destination_template
+1961,cannabis laws Queenstown,cannabis-laws-queenstown,post_tag,1,destination_template
+1962,CBD legality Queenstown,cbd-legality-queenstown,post_tag,1,destination_template
+1963,drug laws Queenstown,drug-laws-queenstown,post_tag,1,destination_template
+1964,weed prices Queenstown,weed-prices-queenstown,post_tag,1,destination_template
+1965,nightlife weed Queenstown,nightlife-weed-queenstown,post_tag,1,destination_template
+1966,marijuana culture Queenstown,marijuana-culture-queenstown,post_tag,1,destination_template
+1967,weed tourism Queenstown,weed-tourism-queenstown,post_tag,1,destination_template
+1968,tourist safety Queenstown,tourist-safety-queenstown,post_tag,1,destination_template
+1969,Weed in Dunedin,weed-in-dunedin,post_tag,1,destination_template
+1970,Cannabis in Dunedin,cannabis-in-dunedin,post_tag,1,destination_template
+1971,cannabis laws Dunedin,cannabis-laws-dunedin,post_tag,1,destination_template
+1972,CBD legality Dunedin,cbd-legality-dunedin,post_tag,1,destination_template
+1973,drug laws Dunedin,drug-laws-dunedin,post_tag,1,destination_template
+1974,weed prices Dunedin,weed-prices-dunedin,post_tag,1,destination_template
+1975,nightlife weed Dunedin,nightlife-weed-dunedin,post_tag,1,destination_template
+1976,marijuana culture Dunedin,marijuana-culture-dunedin,post_tag,1,destination_template

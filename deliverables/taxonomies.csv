@@ -1,0 +1,5 @@
+name,label,description,hierarchical,types,rest_base,terms_captured
+category,Categories,,yes,post,categories,1541
+post_tag,Tags,,no,post,tags,397
+nav_menu,Navigation Menus,,no,nav_menu_item,menus,0
+wp_pattern_category,Pattern Categories,,no,wp_block,wp_pattern_category,0

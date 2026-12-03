@@ -1,0 +1,109 @@
+total terms        : 1541
+top-level terms    : 293
+  legacy (<347)    : 124
+  travel countries : 163
+  topical hubs     : 6
+children           : 1248
+max depth          : 
+depth histogram    : {0: 293, 1: 1248}
+
+posts total              : 1538
+posts w/ geo category    : 1497
+posts geo inferred (URL) : 0
+posts with NO geo at all : 41
+    (2471, 'https://traveltourcare.com/cannabinoids-and-epilepsy/visiting-al-qurayyat-heres-what-you-should-know-about-cannabis-laws/', [247, 252, 249, 279])
+    (3950, 'https://traveltourcare.com/cannabis-basics-and-history/complete-guide-to-cannabis-laws-in-kagoshima-2026/', [35, 268])
+    (4312, 'https://traveltourcare.com/cannabinoid-therapy/weed-tourism-in-jakarta/', [247, 252, 249])
+    (5282, 'https://traveltourcare.com/cannabis-compliance-and-laws/cannabis-legal-guide-valmiera/', [254, 35, 280, 260])
+    (5573, 'https://traveltourcare.com/uncategorized/acoruna-cannabis-laws-2026/', [1])
+    (6053, 'https://traveltourcare.com/uncategorized/nabinagar-cannabis-laws-2026/', [1])
+    (10047, 'https://traveltourcare.com/cannabis-cultivation/discovering-weed-in-burkina-faso/', [196, 266])
+    (10261, 'https://traveltourcare.com/popular-cannabis-strains/cannabis-laws-in-namibia-2026/', [187])
+    (12261, 'https://traveltourcare.com/cannabinoid-therapy/weed-in-baku/', [247, 252, 249])
+    (12578, 'https://traveltourcare.com/travel-intelligence/iucn-red-list-2026-travel-wildlife-conservation/', [15269])
+    (16900, 'https://traveltourcare.com/popular-cannabis-strains/cannabis-in-bordeaux-2026-laws-medical-cannabis-tourist-travel-guide/', [187])
+    (21069, 'https://traveltourcare.com/travel-intelligence/best-parks-and-tourist-centers-in-france/', [15269])
+    (21136, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-spain/', [187])
+    (21165, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-united-states/', [187])
+    (21176, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-italy/', [187])
+    (21179, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-turkiye-national-parks-heritage-sites-gardens-and-travel-advice-2026/', [187])
+    (21362, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-mexico/', [187])
+    (21366, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-united-kingdom/', [187])
+    (21369, 'https://traveltourcare.com/travel-safety-wellness/best-parks-and-tourist-centers-in-germany/', [15271])
+    (21372, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-greece/', [187])
+    (21375, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-japan/', [187])
+    (21437, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-thailand/', [187])
+    (21470, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-canada/', [187])
+    (21793, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-china/', [187])
+    (21796, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-portugal/', [187])
+    (21803, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-switzerland/', [187])
+    (21843, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-united-arab-emirates/', [187])
+    (21846, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-australia/', [187])
+    (21867, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-egypt/', [187])
+    (21875, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-morocco/', [187])
+    (21883, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-india/', [187])
+    (21895, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-indonesia/', [187])
+    (21998, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-malaysia/', [187])
+    (22001, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-vietnam/', [187])
+    (22004, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-south-korea/', [187])
+    (22007, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-singapore/', [187])
+    (22012, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-south-africa/', [187])
+    (22015, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-brazil/', [187])
+    (22018, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-peru/', [187])
+    (22029, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-argentina-national-parks-heritage-sites-gardens-and-travel-advice-2026/', [187])
+    (22032, 'https://traveltourcare.com/popular-cannabis-strains/best-parks-and-tourist-centers-in-tanzania/', [187])
+
+posts in >1 country       : 7
+    (10308, [1436, 15281]) ['South Korea', 'south-korea']
+    (12105, [1437, 1468]) ['South Sudan', 'Sudan']
+    (23921, [535, 1668]) ['China', 'Vietnam']
+    (23922, [535, 1668]) ['China', 'Vietnam']
+    (23923, [535, 1668]) ['China', 'Vietnam']
+    (23924, [535, 1668]) ['China', 'Vietnam']
+    (23931, [535, 1668]) ['China', 'Vietnam']
+
+city set but country term missing on post: 11
+   post 1414 -> ['Romania']
+   post 2033 -> ['China']
+   post 2267 -> ['Italy']
+   post 2311 -> ['Jordan']
+   post 4203 -> ['India']
+   post 4313 -> ['Indonesia']
+   post 5163 -> ['Switzerland']
+   post 12099 -> ['Spain']
+   post 24008 -> ['Japan']
+   post 24009 -> ['Japan']
+   post 24014 -> ['Japan']
+
+=== country reconciliation (term count vs distinct posts) ===
+countries with posts: 155
+countries with 0 posts: 8
+count != actual: 0
+
+=== duplicate city posts (same city term, >1 post) ===
+city terms with duplicate posts: 134
+   Cordoba                      id=374   posts=[5416, 5555]
+   Ashtarak                     id=389   posts=[5307, 5321]
+   Goris                        id=393   posts=[5322, 5323]
+   Ijevan                       id=396   posts=[5305, 5309]
+   Kapan                        id=397   posts=[5306, 5320]
+   Vagharshapat                 id=399   posts=[5296, 5308]
+   Perth                        id=411   posts=[12064, 12095]
+   Khirdalan                    id=430   posts=[3789, 3791]
+   Antwerp                      id=467   posts=[2969, 4980]
+   Bruges                       id=468   posts=[2963, 4979]
+   Brussels                     id=469   posts=[2931, 4998]
+   Charleroi                    id=470   posts=[2932, 4995]
+   Ghent                        id=472   posts=[2967, 4994]
+   Potosi                       id=483   posts=[5467, 5483]
+   Santiago                     id=534   posts=[4473, 4486]
+   Baotou                       id=537   posts=[2092, 23921, 23922, 23923, 23924, 23931]
+   Beijing                      id=538   posts=[2047, 23897, 23921, 23922, 23923, 23924, 23931]
+   Changchun                    id=539   posts=[2084, 23897]
+   Changsha                     id=540   posts=[2119, 23897, 23921, 23922, 23923, 23924, 23931]
+   Changzho                     id=541   posts=[2161, 23897]
+
+=== city terms with 0 posts (candidates for duplicate/empty) ===
+50
+=== root geo terms with 0 posts and 0 children ===
+8 ['Mali', 'Oman', 'Papua New Guinea', 'Sardinia', 'Chongqing', 'Guangzhou', 'Kadoma', 'Burkina Faso']

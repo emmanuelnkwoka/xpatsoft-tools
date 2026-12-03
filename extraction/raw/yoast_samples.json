@@ -1,0 +1,32 @@
+{
+  "_note": "Yoast head samples fetched 2026-12-02 via wp/v2 types with _fields=yoast_head_json.* (public REST). Only fields present in the response are recorded; absent fields are null.",
+  "samples": [
+    {"id": 20809, "type": "page", "slug": "homepage", "url": "https://traveltourcare.com/",
+     "title": "Homepage |", "description": null, "og_title": null, "og_description": null,
+     "robots": "index,follow", "canonical": "https://traveltourcare.com/"},
+    {"id": 24050, "type": "page", "slug": "tour-guide", "url": "https://traveltourcare.com/tour-guide/",
+     "title": "Tour Guide |", "description": null, "og_title": null, "og_description": null,
+     "robots": "index,follow", "canonical": "https://traveltourcare.com/tour-guide/",
+     "schema_types": ["WebPage", "BreadcrumbList", "WebSite", "Organization"],
+     "organization_description": "Global Travel Intelligence Platform helping travelers explore the world through destination intelligence, responsible tourism, travel wellness, conservation, culture, eco-parks and botanical gardens.",
+     "organization_sameAs": ["https://web.facebook.com/traveltourcare/", "https://www.youtube.com/@traveltourcare", "https://www.pinterest.com/traveltourcare/"],
+     "website_description": "Make travel information easier to access and use so people can make safer, smarter and better-informed travel decisions."},
+    {"id": 1303, "type": "post", "kind": "city_guide", "slug": "ravenna-cannabis-laws-2026", "url": "https://traveltourcare.com/italy/ravenna-cannabis-laws-2026/",
+     "title": "Cannabis in Ravenna (2026): Laws, Medical Cannabis & Tourist", "description": "Learn cannabis laws in Ravenna, Italy for 2026. Includes recreational restrictions, medical cannabis access, CBD regulations, public consumption rules, and travel guidance for tourists.",
+     "og_title": null, "og_description": null, "robots": "index,follow", "canonical": "https://traveltourcare.com/italy/ravenna-cannabis-laws-2026/"},
+    {"id": 10308, "type": "post", "kind": "country_guide", "slug": "south-korea-cannabis-laws-2026", "url": "https://traveltourcare.com/south-korea/south-korea-cannabis-laws-2026/",
+     "title": "Travel Guide to Cannabis Laws in South Korea (2026)", "description": "Planning a trip to South Korea? Learn cannabis laws in 2026, including recreational restrictions, medical cannabis rules, CBD regulations, legal risks, and travel advice.",
+     "canonical": "https://traveltourcare.com/south-korea/south-korea-cannabis-laws-2026/"},
+    {"id": 21069, "type": "post", "kind": "parks_series", "slug": "best-parks-and-tourist-centers-in-france", "url": "https://traveltourcare.com/travel-intelligence/best-parks-and-tourist-centers-in-france/",
+     "title": "Best Parks and Tourist Centers in France (2026)", "description": "Explore the best parks, heritage sites, gardens and tourist centres in France, with practical 2026 travel context .",
+     "canonical": "https://traveltourcare.com/travel-intelligence/best-parks-and-tourist-centers-in-france/"}
+  ],
+  "templates_observed": {
+    "city_guide_title": "Cannabis in {City} (2026): Laws, Medical Cannabis & Tourist ...",
+    "city_guide_description": "Learn cannabis laws in {City}, {Country} for 2026. Includes recreational restrictions, medical cannabis access, CBD regulations, public consumption rules, and travel guidance for tourists.",
+    "country_guide_title": "Travel Guide to Cannabis Laws in {Country} (2026)",
+    "country_guide_description": "Planning a trip to {Country}? Learn cannabis laws in 2026, including recreational restrictions, medical cannabis rules, CBD regulations, legal risks, and travel advice.",
+    "parks_series_title": "Best Parks and Tourist Centers in {Country} (2026)",
+    "parks_series_description": "Explore the best parks, heritage sites, gardens and tourist centres in {Country}, with practical 2026 travel context ."
+  }
+}
